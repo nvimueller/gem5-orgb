@@ -3,7 +3,7 @@
 #include <string.h>
 #include <stdbool.h>
 
-#define N 1000
+#define N 10000
 #define TAPESIZE ((2 * N) + 10)
 
 void filltape(int tape[]) {
@@ -44,8 +44,8 @@ void runmachine(char table[][5][4], int tape[], int state[]) {
 		if (state[2] == rejectstate || state[2] == acceptstate) finalstate = true;
 		if (finalstate == true) break;
 	}
-	if (state[2] == acceptstate) printf("palavra aceita");
-	else printf("palavra rejeitada");
+	if (state[2] == acceptstate) printf("palavra aceita\n");
+	else printf("palavra rejeitada\n");
 	return;
 }
 
