@@ -3,7 +3,7 @@
 #include <string.h>
 #include <stdbool.h>
 
-#define N 10000
+#define N 100
 #define TAPESIZE ((2 * N) + 10)
 
 void filltape(int tape[]) {
