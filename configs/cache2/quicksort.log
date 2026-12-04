@@ -1,0 +1,51 @@
+gem5 Simulator System.  http://gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 compiled Nov 10 2018 09:10:35
+gem5 started Dec  4 2026 17:52:24
+gem5 executing on orgb-VirtualBox, pid 12378
+command line: ./gem5 orgb_configs/simulate.py run-benchmark -c orgb_progs/quicksort
+
+[95m***************************************************************************[0m
+[95m********************** gem5 configuration script **************************[0m
+[95m***************************** simulate.py *********************************[0m
+[95m***************************************************************************[0m
+
+[94mSetting up system ...[0m
+[93mUsing MyO3CPU CPU.[0m
+[92mDone.[0m
+
+[94mSetting up the process to run ...[0m
+[93mCustom benchmark selected.[0m
+[93mCommand           : orgb_progs/quicksort[0m
+[93mCommand-line args : (none)[0m
+[92mDone[0m
+
+[94mSetting environmental variables ...[0m
+[93m(no environmental variables to set)[0m
+[92mDone[0m
+
+[94mInstantiating process ...[0m
+[94mProgram to run: orgb_progs/quicksort [0m
+[92mDone[0m
+
+[94mInstantiating system ...[0m
+Global frequency set at 1000000000000 ticks per second
+warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (512 Mbytes)
+0: system.remote_gdb: listening for remote gdb on port 7000
+[92mDone[0m
+
+[95m*********************** Beginning gem5 simulation ************************[0m
+info: Entering event queue @ 0.  Starting simulation...
+warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+      Returning '/home/orgb/gem5/orgb_progs/quicksort'
+info: Increasing stack size by one page.
+warn: ignoring syscall access(...)
+N = 100000
+Ordenado: sim
+Checksum: 13101267741689071416
+[95m**************************************************************************[0m
+[92mDone.[0m
+[92mFinished at tick 71101681500.[0m
+[92mStatus: exiting with last active thread context.[0m
+[95m**************************************************************************[0m

@@ -1,0 +1,1215 @@
+
+---------- Begin Simulation Statistics ----------
+sim_seconds                                  0.009374                       # Number of seconds simulated
+sim_ticks                                  9373734500                       # Number of ticks simulated
+final_tick                                 9373734500                       # Number of ticks from beginning of simulation (restored from checkpoints and never reset)
+sim_freq                                 1000000000000                       # Frequency of simulated ticks
+host_inst_rate                                 389378                       # Simulator instruction rate (inst/s)
+host_op_rate                                   519257                       # Simulator op (including micro ops) rate (op/s)
+host_tick_rate                              501616252                       # Simulator tick rate (ticks/s)
+host_mem_usage                                 658272                       # Number of bytes of host memory used
+host_seconds                                    18.69                       # Real time elapsed on the host
+sim_insts                                     7276330                       # Number of instructions simulated
+sim_ops                                       9703385                       # Number of ops (including micro ops) simulated
+system.clk_domain.voltage_domain.voltage            1                       # Voltage in Volts
+system.clk_domain.clock                           500                       # Clock period in ticks
+system.mem_ctrl.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.mem_ctrl.bytes_read::.cpu.inst           48064                       # Number of bytes read from this memory
+system.mem_ctrl.bytes_read::.cpu.data          115584                       # Number of bytes read from this memory
+system.mem_ctrl.bytes_read::total              163648                       # Number of bytes read from this memory
+system.mem_ctrl.bytes_inst_read::.cpu.inst        48064                       # Number of instructions bytes read from this memory
+system.mem_ctrl.bytes_inst_read::total          48064                       # Number of instructions bytes read from this memory
+system.mem_ctrl.num_reads::.cpu.inst              751                       # Number of read requests responded to by this memory
+system.mem_ctrl.num_reads::.cpu.data             1806                       # Number of read requests responded to by this memory
+system.mem_ctrl.num_reads::total                 2557                       # Number of read requests responded to by this memory
+system.mem_ctrl.bw_read::.cpu.inst            5127519                       # Total read bandwidth from this memory (bytes/s)
+system.mem_ctrl.bw_read::.cpu.data           12330624                       # Total read bandwidth from this memory (bytes/s)
+system.mem_ctrl.bw_read::total               17458143                       # Total read bandwidth from this memory (bytes/s)
+system.mem_ctrl.bw_inst_read::.cpu.inst       5127519                       # Instruction read bandwidth from this memory (bytes/s)
+system.mem_ctrl.bw_inst_read::total           5127519                       # Instruction read bandwidth from this memory (bytes/s)
+system.mem_ctrl.bw_total::.cpu.inst           5127519                       # Total bandwidth to/from this memory (bytes/s)
+system.mem_ctrl.bw_total::.cpu.data          12330624                       # Total bandwidth to/from this memory (bytes/s)
+system.mem_ctrl.bw_total::total              17458143                       # Total bandwidth to/from this memory (bytes/s)
+system.mem_ctrl.avgPriority_.cpu.inst::samples       751.00                       # Average QoS priority value for accepted requests
+system.mem_ctrl.avgPriority_.cpu.data::samples      1806.00                       # Average QoS priority value for accepted requests
+system.mem_ctrl.priorityMinLatency       0.000000018750                       # per QoS priority minimum request to response latency (s)
+system.mem_ctrl.priorityMaxLatency       0.000001101750                       # per QoS priority maximum request to response latency (s)
+system.mem_ctrl.numReadWriteTurnArounds             0                       # Number of turnarounds from READ to WRITE
+system.mem_ctrl.numWriteReadTurnArounds             0                       # Number of turnarounds from WRITE to READ
+system.mem_ctrl.numStayReadState                 5175                       # Number of times bus staying in READ state
+system.mem_ctrl.numStayWriteState                   0                       # Number of times bus staying in WRITE state
+system.mem_ctrl.readReqs                         2557                       # Number of read requests accepted
+system.mem_ctrl.writeReqs                           0                       # Number of write requests accepted
+system.mem_ctrl.readBursts                       2557                       # Number of DRAM read bursts, including those serviced by the write queue
+system.mem_ctrl.writeBursts                         0                       # Number of DRAM write bursts, including those merged in the write queue
+system.mem_ctrl.bytesReadDRAM                  163648                       # Total number of bytes read from DRAM
+system.mem_ctrl.bytesReadWrQ                        0                       # Total number of bytes read from write queue
+system.mem_ctrl.bytesWritten                        0                       # Total number of bytes written to DRAM
+system.mem_ctrl.bytesReadSys                   163648                       # Total read bytes from the system interface side
+system.mem_ctrl.bytesWrittenSys                     0                       # Total written bytes from the system interface side
+system.mem_ctrl.servicedByWrQ                       0                       # Number of DRAM read bursts serviced by the write queue
+system.mem_ctrl.mergedWrBursts                      0                       # Number of DRAM write bursts merged with an existing one
+system.mem_ctrl.neitherReadNorWriteReqs             0                       # Number of requests that are neither read nor write
+system.mem_ctrl.perBankRdBursts::0                248                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::1                195                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::2                198                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::3                110                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::4                106                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::5                104                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::6                169                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::7                145                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::8                109                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::9                131                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::10               186                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::11               156                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::12               233                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::13               157                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::14               170                       # Per bank write bursts
+system.mem_ctrl.perBankRdBursts::15               140                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::0                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::1                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::2                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::3                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::4                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::5                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::6                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::7                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::8                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::9                  0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::10                 0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::11                 0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::12                 0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::13                 0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::14                 0                       # Per bank write bursts
+system.mem_ctrl.perBankWrBursts::15                 0                       # Per bank write bursts
+system.mem_ctrl.numRdRetry                          0                       # Number of times read queue was full causing retry
+system.mem_ctrl.numWrRetry                          0                       # Number of times write queue was full causing retry
+system.mem_ctrl.totGap                     9373629000                       # Total gap between requests
+system.mem_ctrl.readPktSize::0                      0                       # Read request sizes (log2)
+system.mem_ctrl.readPktSize::1                      0                       # Read request sizes (log2)
+system.mem_ctrl.readPktSize::2                      0                       # Read request sizes (log2)
+system.mem_ctrl.readPktSize::3                      0                       # Read request sizes (log2)
+system.mem_ctrl.readPktSize::4                      0                       # Read request sizes (log2)
+system.mem_ctrl.readPktSize::5                      0                       # Read request sizes (log2)
+system.mem_ctrl.readPktSize::6                   2557                       # Read request sizes (log2)
+system.mem_ctrl.writePktSize::0                     0                       # Write request sizes (log2)
+system.mem_ctrl.writePktSize::1                     0                       # Write request sizes (log2)
+system.mem_ctrl.writePktSize::2                     0                       # Write request sizes (log2)
+system.mem_ctrl.writePktSize::3                     0                       # Write request sizes (log2)
+system.mem_ctrl.writePktSize::4                     0                       # Write request sizes (log2)
+system.mem_ctrl.writePktSize::5                     0                       # Write request sizes (log2)
+system.mem_ctrl.writePktSize::6                     0                       # Write request sizes (log2)
+system.mem_ctrl.rdQLenPdf::0                     2157                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::1                      309                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::2                       77                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::3                       14                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::4                        0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::5                        0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::6                        0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::7                        0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::8                        0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::9                        0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::10                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::11                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::12                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::13                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::14                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::15                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::16                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::17                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::18                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::19                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::20                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::21                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::22                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::23                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::24                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::25                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::26                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::27                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::28                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::29                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::30                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.rdQLenPdf::31                       0                       # What read queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::0                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::1                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::2                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::3                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::4                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::5                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::6                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::7                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::8                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::9                        0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::10                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::11                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::12                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::13                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::14                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::15                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::16                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::17                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::18                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::19                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::20                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::21                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::22                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::23                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::24                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::25                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::26                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::27                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::28                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::29                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::30                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::31                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::32                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::33                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::34                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::35                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::36                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::37                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::38                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::39                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::40                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::41                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::42                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::43                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::44                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::45                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::46                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::47                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::48                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::49                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::50                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::51                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::52                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::53                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::54                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::55                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::56                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::57                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::58                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::59                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::60                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::61                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::62                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.wrQLenPdf::63                       0                       # What write queue length does an incoming req see
+system.mem_ctrl.bytesPerActivate::samples          411                       # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::mean     395.055961                       # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::gmean    242.793270                       # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::stdev    358.638733                       # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::0-127            79     19.22%     19.22% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::128-255          150     36.50%     55.72% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::256-383           23      5.60%     61.31% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::384-511           18      4.38%     65.69% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::512-639           10      2.43%     68.13% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::640-767            9      2.19%     70.32% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::768-895            6      1.46%     71.78% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::896-1023           98     23.84%     95.62% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::1024-1151           18      4.38%    100.00% # Bytes accessed per row activation
+system.mem_ctrl.bytesPerActivate::total           411                       # Bytes accessed per row activation
+system.mem_ctrl.masterReadBytes::.cpu.inst        48064                       # Per-master bytes read from memory
+system.mem_ctrl.masterReadBytes::.cpu.data       115584                       # Per-master bytes read from memory
+system.mem_ctrl.masterReadRate::.cpu.inst 5127518.813339550048                       # Per-master bytes read from memory rate (Bytes/sec)
+system.mem_ctrl.masterReadRate::.cpu.data 12330624.469895109534                       # Per-master bytes read from memory rate (Bytes/sec)
+system.mem_ctrl.masterReadAccesses::.cpu.inst          751                       # Per-master read serviced memory accesses
+system.mem_ctrl.masterReadAccesses::.cpu.data         1806                       # Per-master read serviced memory accesses
+system.mem_ctrl.masterReadTotalLat::.cpu.inst     25897250                       # Per-master read total memory access latency
+system.mem_ctrl.masterReadTotalLat::.cpu.data     60495250                       # Per-master read total memory access latency
+system.mem_ctrl.masterReadAvgLat::.cpu.inst     34483.69                       # Per-master read average memory access latency
+system.mem_ctrl.masterReadAvgLat::.cpu.data     33496.82                       # Per-master read average memory access latency
+system.mem_ctrl.totQLat                      38448750                       # Total ticks spent queuing
+system.mem_ctrl.totMemAccLat                 86392500                       # Total ticks spent from burst creation until serviced by the DRAM
+system.mem_ctrl.totBusLat                    12785000                       # Total ticks spent in databus transfers
+system.mem_ctrl.avgQLat                      15036.66                       # Average queueing delay per DRAM burst
+system.mem_ctrl.avgBusLat                     5000.00                       # Average bus latency per DRAM burst
+system.mem_ctrl.avgMemAccLat                 33786.66                       # Average memory access latency per DRAM burst
+system.mem_ctrl.avgRdBW                         17.46                       # Average DRAM read bandwidth in MiByte/s
+system.mem_ctrl.avgWrBW                          0.00                       # Average achieved write bandwidth in MiByte/s
+system.mem_ctrl.avgRdBWSys                      17.46                       # Average system read bandwidth in MiByte/s
+system.mem_ctrl.avgWrBWSys                       0.00                       # Average system write bandwidth in MiByte/s
+system.mem_ctrl.peakBW                       12800.00                       # Theoretical peak bandwidth in MiByte/s
+system.mem_ctrl.busUtil                          0.14                       # Data bus utilization in percentage
+system.mem_ctrl.busUtilRead                      0.14                       # Data bus utilization in percentage for reads
+system.mem_ctrl.busUtilWrite                     0.00                       # Data bus utilization in percentage for writes
+system.mem_ctrl.avgRdQLen                        1.96                       # Average read queue length when enqueuing
+system.mem_ctrl.avgWrQLen                        0.00                       # Average write queue length when enqueuing
+system.mem_ctrl.readRowHits                      2140                       # Number of row buffer hits during reads
+system.mem_ctrl.writeRowHits                        0                       # Number of row buffer hits during writes
+system.mem_ctrl.readRowHitRate                  83.69                       # Row buffer hit rate for reads
+system.mem_ctrl.writeRowHitRate                   nan                       # Row buffer hit rate for writes
+system.mem_ctrl.avgGap                     3665869.77                       # Average gap between requests
+system.mem_ctrl.pageHitRate                     83.69                       # Row buffer hit rate, read and write combined
+system.mem_ctrl_0.actEnergy                   1342320                       # Energy for activate commands per rank (pJ)
+system.mem_ctrl_0.preEnergy                    705870                       # Energy for precharge commands per rank (pJ)
+system.mem_ctrl_0.readEnergy                  9103500                       # Energy for read commands per rank (pJ)
+system.mem_ctrl_0.writeEnergy                       0                       # Energy for write commands per rank (pJ)
+system.mem_ctrl_0.refreshEnergy          26429520.000000                       # Energy for refresh commands per rank (pJ)
+system.mem_ctrl_0.actBackEnergy              20034360                       # Energy for active background per rank (pJ)
+system.mem_ctrl_0.preBackEnergy                786240                       # Energy for precharge background per rank (pJ)
+system.mem_ctrl_0.actPowerDownEnergy        123141090                       # Energy for active power-down per rank (pJ)
+system.mem_ctrl_0.prePowerDownEnergy          8515680                       # Energy for precharge power-down per rank (pJ)
+system.mem_ctrl_0.selfRefreshEnergy        2169631680                       # Energy for self refresh per rank (pJ)
+system.mem_ctrl_0.totalEnergy              2359690260                       # Total energy per rank (pJ)
+system.mem_ctrl_0.averagePower             251.734275                       # Core power per rank (mW)
+system.mem_ctrl_0.totalIdleTime            9327755250                       # Total Idle time Per DRAM Rank
+system.mem_ctrl_0.memoryStateTime::IDLE        854500                       # Time in different power states
+system.mem_ctrl_0.memoryStateTime::REF       11180000                       # Time in different power states
+system.mem_ctrl_0.memoryStateTime::SREF    9035530500                       # Time in different power states
+system.mem_ctrl_0.memoryStateTime::PRE_PDN     22173500                       # Time in different power states
+system.mem_ctrl_0.memoryStateTime::ACT       33896250                       # Time in different power states
+system.mem_ctrl_0.memoryStateTime::ACT_PDN    270099750                       # Time in different power states
+system.mem_ctrl_1.actEnergy                   1635060                       # Energy for activate commands per rank (pJ)
+system.mem_ctrl_1.preEnergy                    853875                       # Energy for precharge commands per rank (pJ)
+system.mem_ctrl_1.readEnergy                  9153480                       # Energy for read commands per rank (pJ)
+system.mem_ctrl_1.writeEnergy                       0                       # Energy for write commands per rank (pJ)
+system.mem_ctrl_1.refreshEnergy          26429520.000000                       # Energy for refresh commands per rank (pJ)
+system.mem_ctrl_1.actBackEnergy              20848890                       # Energy for active background per rank (pJ)
+system.mem_ctrl_1.preBackEnergy                810240                       # Energy for precharge background per rank (pJ)
+system.mem_ctrl_1.actPowerDownEnergy        124492560                       # Energy for active power-down per rank (pJ)
+system.mem_ctrl_1.prePowerDownEnergy          6924960                       # Energy for precharge power-down per rank (pJ)
+system.mem_ctrl_1.selfRefreshEnergy        2169470880                       # Energy for self refresh per rank (pJ)
+system.mem_ctrl_1.totalEnergy              2360619465                       # Total energy per rank (pJ)
+system.mem_ctrl_1.averagePower             251.833404                       # Core power per rank (mW)
+system.mem_ctrl_1.totalIdleTime            9325751750                       # Total Idle time Per DRAM Rank
+system.mem_ctrl_1.memoryStateTime::IDLE        904500                       # Time in different power states
+system.mem_ctrl_1.memoryStateTime::REF       11180000                       # Time in different power states
+system.mem_ctrl_1.memoryStateTime::SREF    9034860500                       # Time in different power states
+system.mem_ctrl_1.memoryStateTime::PRE_PDN     18030250                       # Time in different power states
+system.mem_ctrl_1.memoryStateTime::ACT       35714500                       # Time in different power states
+system.mem_ctrl_1.memoryStateTime::ACT_PDN    273044750                       # Time in different power states
+system.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.branchPred.lookups                  331324                       # Number of BP lookups
+system.cpu.branchPred.condPredicted            331324                       # Number of conditional branches predicted
+system.cpu.branchPred.condIncorrect              5764                       # Number of conditional branches incorrect
+system.cpu.branchPred.BTBLookups               309722                       # Number of BTB lookups
+system.cpu.branchPred.BTBHits                       0                       # Number of BTB hits
+system.cpu.branchPred.BTBCorrect                    0                       # Number of correct BTB predictions (this stat may not work properly.
+system.cpu.branchPred.BTBHitPct              0.000000                       # BTB Hit Percentage
+system.cpu.branchPred.usedRAS                    8453                       # Number of times the RAS was used to get a target.
+system.cpu.branchPred.RASInCorrect                 96                       # Number of incorrect RAS predictions.
+system.cpu.branchPred.indirectLookups          309722                       # Number of indirect predictor lookups.
+system.cpu.branchPred.indirectHits             308588                       # Number of indirect target hits.
+system.cpu.branchPred.indirectMisses             1134                       # Number of indirect misses.
+system.cpu.branchPredindirectMispredicted          423                       # Number of mispredicted indirect branches.
+system.cpu.dtb.walker.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.dtb.rdAccesses                     2790984                       # TLB accesses on read requests
+system.cpu.dtb.wrAccesses                      593193                       # TLB accesses on write requests
+system.cpu.dtb.rdMisses                        262416                       # TLB misses on read requests
+system.cpu.dtb.wrMisses                          4314                       # TLB misses on write requests
+system.cpu.apic_clk_domain.clock                 8000                       # Clock period in ticks
+system.cpu.interrupts.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.itb.walker.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.itb.rdAccesses                           0                       # TLB accesses on read requests
+system.cpu.itb.wrAccesses                      886473                       # TLB accesses on write requests
+system.cpu.itb.rdMisses                             0                       # TLB misses on read requests
+system.cpu.itb.wrMisses                           215                       # TLB misses on write requests
+system.cpu.workload.numSyscalls                    13                       # Number of system calls
+system.cpu.pwrStateResidencyTicks::ON      9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.numCycles                         18747470                       # number of cpu cycles simulated
+system.cpu.numWorkItemsStarted                      0                       # number of work items this cpu started
+system.cpu.numWorkItemsCompleted                    0                       # number of work items this cpu completed
+system.cpu.fetch.icacheStallCycles              48274                       # Number of cycles fetch is stalled on an Icache miss
+system.cpu.fetch.Insts                        7556730                       # Number of instructions fetch has processed
+system.cpu.fetch.Branches                      331324                       # Number of branches that fetch encountered
+system.cpu.fetch.predictedBranches             317041                       # Number of branches that fetch has predicted taken
+system.cpu.fetch.Cycles                      18656146                       # Number of cycles fetch has run and was not squashing or blocked
+system.cpu.fetch.SquashCycles                   11872                       # Number of cycles fetch has spent squashing
+system.cpu.fetch.MiscStallCycles                  136                       # Number of cycles fetch has spent waiting on interrupts, or bad addresses, or out of MSHRs
+system.cpu.fetch.PendingTrapStallCycles          1861                       # Number of stall cycles due to pending traps
+system.cpu.fetch.PendingQuiesceStallCycles           18                       # Number of stall cycles due to pending quiesce instructions
+system.cpu.fetch.CacheLines                    886312                       # Number of cache lines fetched
+system.cpu.fetch.IcacheSquashes                   502                       # Number of outstanding Icache misses that were squashed
+system.cpu.fetch.rateDist::samples           18712371                       # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::mean              0.538349                       # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::stdev             0.869049                       # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::underflows               0      0.00%      0.00% # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::0                 13379508     71.50%     71.50% # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::1                   591933      3.16%     74.66% # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::2                  4740930     25.34%    100.00% # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::overflows                0      0.00%    100.00% # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::min_value                0                       # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::max_value                2                       # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.rateDist::total             18712371                       # Number of instructions fetched each cycle (Total)
+system.cpu.fetch.branchRate                  0.017673                       # Number of branch fetches per cycle
+system.cpu.fetch.rate                        0.403080                       # Number of inst fetches per cycle
+system.cpu.decode.IdleCycles                   862664                       # Number of cycles decode is idle
+system.cpu.decode.BlockedCycles              12861205                       # Number of cycles decode is blocked
+system.cpu.decode.RunCycles                   3907268                       # Number of cycles decode is running
+system.cpu.decode.UnblockCycles               1075298                       # Number of cycles decode is unblocking
+system.cpu.decode.SquashCycles                   5936                       # Number of cycles decode is squashing
+system.cpu.decode.DecodedInsts                9919352                       # Number of instructions handled by decode
+system.cpu.decode.SquashedInsts                 20546                       # Number of squashed instructions handled by decode
+system.cpu.rename.SquashCycles                   5936                       # Number of cycles rename is squashing
+system.cpu.rename.IdleCycles                  1421072                       # Number of cycles rename is idle
+system.cpu.rename.BlockCycles                11292932                       # Number of cycles rename is blocking
+system.cpu.rename.serializeStallCycles           1545                       # count of cycles rename stalled for serializing inst
+system.cpu.rename.RunCycles                   4153842                       # Number of cycles rename is running
+system.cpu.rename.UnblockCycles               1837044                       # Number of cycles rename is unblocking
+system.cpu.rename.RenamedInsts                9898400                       # Number of instructions processed by rename
+system.cpu.rename.SquashedInsts                 10286                       # Number of squashed instructions processed by rename
+system.cpu.rename.ROBFullEvents                    44                       # Number of times rename has blocked due to ROB full
+system.cpu.rename.IQFullEvents                1331112                       # Number of times rename has blocked due to IQ full
+system.cpu.rename.LQFullEvents                      8                       # Number of times rename has blocked due to LQ full
+system.cpu.rename.SQFullEvents                 225037                       # Number of times rename has blocked due to SQ full
+system.cpu.rename.RenamedOperands            12419193                       # Number of destination operands rename has renamed
+system.cpu.rename.RenameLookups              24569301                       # Number of register rename lookups that rename has made
+system.cpu.rename.int_rename_lookups         15866070                       # Number of integer rename lookups
+system.cpu.rename.fp_rename_lookups           1988072                       # Number of floating rename lookups
+system.cpu.rename.CommittedMaps              12167638                       # Number of HB maps that are committed
+system.cpu.rename.UndoneMaps                   251555                       # Number of HB maps that are undone due to squashing
+system.cpu.rename.serializingInsts                 26                       # count of serializing insts renamed
+system.cpu.rename.tempSerializingInsts             25                       # count of temporary serializing insts renamed
+system.cpu.rename.skidInsts                   2152999                       # count of insts added to the skid buffer
+system.cpu.memDep0.insertedLoads              2817553                       # Number of loads inserted to the mem dependence unit.
+system.cpu.memDep0.insertedStores              602630                       # Number of stores inserted to the mem dependence unit.
+system.cpu.memDep0.conflictingLoads           1888973                       # Number of conflicting loads.
+system.cpu.memDep0.conflictingStores           536757                       # Number of conflicting stores.
+system.cpu.iq.iqInstsAdded                    9885465                       # Number of instructions added to the IQ (excludes non-spec)
+system.cpu.iq.iqNonSpecInstsAdded                  97                       # Number of non-speculative instructions added to the IQ
+system.cpu.iq.iqInstsIssued                   9798619                       # Number of instructions issued
+system.cpu.iq.iqSquashedInstsIssued              5094                       # Number of squashed instructions issued
+system.cpu.iq.iqSquashedInstsExamined          182176                       # Number of squashed instructions iterated over during squash; mainly for profiling
+system.cpu.iq.iqSquashedOperandsExamined       279945                       # Number of squashed operands that are examined and possibly removed from graph
+system.cpu.iq.iqSquashedNonSpecRemoved             84                       # Number of squashed non-spec instructions that were removed
+system.cpu.iq.issued_per_cycle::samples      18712371                       # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::mean         0.523644                       # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::stdev        0.771866                       # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::underflows            0      0.00%      0.00% # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::0            12154142     64.95%     64.95% # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::1             3317839     17.73%     82.68% # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::2             3240390     17.32%    100.00% # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::overflows            0      0.00%    100.00% # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::min_value            0                       # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::max_value            2                       # Number of insts issued each cycle
+system.cpu.iq.issued_per_cycle::total        18712371                       # Number of insts issued each cycle
+system.cpu.iq.fu_full::No_OpClass                   0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::IntAlu                       0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::IntMult                      0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::IntDiv                       0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatAdd                     0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatCmp                     0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatCvt                     0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatMult                    0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatMultAcc                 0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatDiv                     0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatMisc                    0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatSqrt                    0      0.00%      0.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdAdd                    247      0.02%      0.02% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdAddAcc                   0      0.00%      0.02% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdAlu                   1562      0.14%      0.17% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdCmp                      0      0.00%      0.17% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdCvt                     26      0.00%      0.17% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdMisc                   124      0.01%      0.18% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdMult                     0      0.00%      0.18% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdMultAcc                  0      0.00%      0.18% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdShift                  122      0.01%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdShiftAcc                 0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdSqrt                     0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatAdd                 0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatAlu                 0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatCmp                 0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatCvt                 1      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatDiv                 0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatMisc                0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatMult                0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatMultAcc             0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdFloatSqrt                0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdAes                      0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdAesMix                   0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdSha1Hash                 0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdSha1Hash2                0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdSha256Hash               0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdSha256Hash2              0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdShaSigma2                0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::SimdShaSigma3                0      0.00%      0.19% # attempts to use FU when none available
+system.cpu.iq.fu_full::MemRead                1078095     99.68%     99.88% # attempts to use FU when none available
+system.cpu.iq.fu_full::MemWrite                  1341      0.12%    100.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatMemRead                 0      0.00%    100.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::FloatMemWrite                0      0.00%    100.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::IprAccess                    0      0.00%    100.00% # attempts to use FU when none available
+system.cpu.iq.fu_full::InstPrefetch                 0      0.00%    100.00% # attempts to use FU when none available
+system.cpu.iq.FU_type_0::No_OpClass               711      0.01%      0.01% # Type of FU issued
+system.cpu.iq.FU_type_0::IntAlu               5825713     59.45%     59.46% # Type of FU issued
+system.cpu.iq.FU_type_0::IntMult                 8278      0.08%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::IntDiv                   116      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatAdd                  18      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatCmp                   0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatCvt                   0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatMult                  0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatMultAcc               0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatDiv                   0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatMisc                  0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatSqrt                  0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdAdd                  375      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdAddAcc                 0      0.00%     59.55% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdAlu                16647      0.17%     59.72% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdCmp                    0      0.00%     59.72% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdCvt                  128      0.00%     59.72% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdMisc               16666      0.17%     59.89% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdMult                   0      0.00%     59.89% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdMultAcc                0      0.00%     59.89% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdShift                186      0.00%     59.89% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdShiftAcc               0      0.00%     59.89% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdSqrt                   0      0.00%     59.89% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatAdd          266243      2.72%     62.61% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatAlu               0      0.00%     62.61% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatCmp               0      0.00%     62.61% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatCvt            8194      0.08%     62.70% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatDiv            8192      0.08%     62.78% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatMisc              0      0.00%     62.78% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatMult         262146      2.68%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatMultAcc            0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdFloatSqrt              0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdAes                    0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdAesMix                 0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdSha1Hash               0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdSha1Hash2              0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdSha256Hash             0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdSha256Hash2            0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdShaSigma2              0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::SimdShaSigma3              0      0.00%     65.45% # Type of FU issued
+system.cpu.iq.FU_type_0::MemRead              1980306     20.21%     85.66% # Type of FU issued
+system.cpu.iq.FU_type_0::MemWrite              314386      3.21%     88.87% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatMemRead          811234      8.28%     97.15% # Type of FU issued
+system.cpu.iq.FU_type_0::FloatMemWrite         279080      2.85%    100.00% # Type of FU issued
+system.cpu.iq.FU_type_0::IprAccess                  0      0.00%    100.00% # Type of FU issued
+system.cpu.iq.FU_type_0::InstPrefetch               0      0.00%    100.00% # Type of FU issued
+system.cpu.iq.FU_type_0::total                9798619                       # Type of FU issued
+system.cpu.iq.rate                           0.522664                       # Inst issue rate
+system.cpu.iq.fu_busy_cnt                     1081518                       # FU busy when requested
+system.cpu.iq.fu_busy_rate                   0.110375                       # FU busy rate (busy events/executed inst)
+system.cpu.iq.int_inst_queue_reads           36054849                       # Number of integer instruction queue reads
+system.cpu.iq.int_inst_queue_writes           8350944                       # Number of integer instruction queue writes
+system.cpu.iq.int_inst_queue_wakeup_accesses      8111712                       # Number of integer instruction queue wakeup accesses
+system.cpu.iq.fp_inst_queue_reads             3341372                       # Number of floating instruction queue reads
+system.cpu.iq.fp_inst_queue_writes            1716846                       # Number of floating instruction queue writes
+system.cpu.iq.fp_inst_queue_wakeup_accesses      1669559                       # Number of floating instruction queue wakeup accesses
+system.cpu.iq.vec_inst_queue_reads                  0                       # Number of vector instruction queue reads
+system.cpu.iq.vec_inst_queue_writes                 0                       # Number of vector instruction queue writes
+system.cpu.iq.vec_inst_queue_wakeup_accesses            0                       # Number of vector instruction queue wakeup accesses
+system.cpu.iq.int_alu_accesses                9207704                       # Number of integer alu accesses
+system.cpu.iq.fp_alu_accesses                 1671722                       # Number of floating point alu accesses
+system.cpu.iq.vec_alu_accesses                      0                       # Number of vector alu accesses
+system.cpu.iew.lsq.thread0.forwLoads           601844                       # Number of loads that had data forwarded from stores
+system.cpu.iew.lsq.thread0.invAddrLoads             0                       # Number of loads ignored due to an invalid address
+system.cpu.iew.lsq.thread0.squashedLoads        53247                       # Number of loads squashed
+system.cpu.iew.lsq.thread0.ignoredResponses           10                       # Number of memory responses ignored because the instruction is squashed
+system.cpu.iew.lsq.thread0.memOrderViolation           53                       # Number of memory ordering violations
+system.cpu.iew.lsq.thread0.squashedStores        10209                       # Number of stores squashed
+system.cpu.iew.lsq.thread0.invAddrSwpfs             0                       # Number of software prefetches ignored due to an invalid address
+system.cpu.iew.lsq.thread0.blockedLoads             0                       # Number of blocked loads due to partial load-store forwarding
+system.cpu.iew.lsq.thread0.rescheduledLoads            1                       # Number of loads that were rescheduled
+system.cpu.iew.lsq.thread0.cacheBlocked             9                       # Number of times an access to memory failed due to the cache being blocked
+system.cpu.iew.iewIdleCycles                        0                       # Number of cycles IEW is idle
+system.cpu.iew.iewSquashCycles                   5936                       # Number of cycles IEW is squashing
+system.cpu.iew.iewBlockCycles                 7606692                       # Number of cycles IEW is blocking
+system.cpu.iew.iewUnblockCycles                 29103                       # Number of cycles IEW is unblocking
+system.cpu.iew.iewDispatchedInsts             9885562                       # Number of instructions dispatched to IQ
+system.cpu.iew.iewDispSquashedInsts              1520                       # Number of squashed instructions skipped by dispatch
+system.cpu.iew.iewDispLoadInsts               2817553                       # Number of dispatched load instructions
+system.cpu.iew.iewDispStoreInsts               602630                       # Number of dispatched store instructions
+system.cpu.iew.iewDispNonSpecInsts                 46                       # Number of dispatched non-speculative instructions
+system.cpu.iew.iewIQFullEvents                  13719                       # Number of times the IQ has become full, causing a stall
+system.cpu.iew.iewLSQFullEvents                  2105                       # Number of times the LSQ has become full, causing a stall
+system.cpu.iew.memOrderViolationEvents             53                       # Number of memory order violations
+system.cpu.iew.predictedTakenIncorrect           4411                       # Number of branches that were predicted taken incorrectly
+system.cpu.iew.predictedNotTakenIncorrect         1697                       # Number of branches that were predicted not taken incorrectly
+system.cpu.iew.branchMispredicts                 6108                       # Number of branch mispredicts detected at execute
+system.cpu.iew.iewExecutedInsts               9786180                       # Number of executed instructions
+system.cpu.iew.iewExecLoadInsts               2790972                       # Number of load instructions executed
+system.cpu.iew.iewExecSquashedInsts             12439                       # Number of squashed instructions skipped in execute
+system.cpu.iew.exec_swp                             0                       # number of swp insts executed
+system.cpu.iew.exec_nop                             0                       # number of nop insts executed
+system.cpu.iew.exec_refs                      3384165                       # number of memory reference insts executed
+system.cpu.iew.exec_branches                   319311                       # Number of branches executed
+system.cpu.iew.exec_stores                     593193                       # Number of stores executed
+system.cpu.iew.exec_rate                     0.522000                       # Inst execution rate
+system.cpu.iew.wb_sent                        9781546                       # cumulative count of insts sent to commit
+system.cpu.iew.wb_count                       9781271                       # cumulative count of insts written-back
+system.cpu.iew.wb_producers                   8298752                       # num instructions producing a value
+system.cpu.iew.wb_consumers                  11455061                       # num instructions consuming a value
+system.cpu.iew.wb_rate                       0.521738                       # insts written-back per cycle
+system.cpu.iew.wb_fanout                     0.724462                       # average fanout of values written-back
+system.cpu.commit.commitSquashedInsts          179757                       # The number of squashed insts skipped by commit
+system.cpu.commit.commitNonSpecStalls              13                       # The number of times commit has been forced to stall to communicate backwards
+system.cpu.commit.branchMispredicts              5890                       # The number of times a branch was mispredicted
+system.cpu.commit.committed_per_cycle::samples     18697550                       # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::mean     0.518966                       # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::stdev     0.790008                       # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::underflows            0      0.00%      0.00% # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::0     12495029     66.83%     66.83% # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::1      2701657     14.45%     81.28% # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::2      3500864     18.72%    100.00% # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::overflows            0      0.00%    100.00% # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::min_value            0                       # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::max_value            2                       # Number of insts commited each cycle
+system.cpu.commit.committed_per_cycle::total     18697550                       # Number of insts commited each cycle
+system.cpu.commit.committedInsts              7276330                       # Number of instructions committed
+system.cpu.commit.committedOps                9703385                       # Number of ops (including micro ops) committed
+system.cpu.commit.swp_count                         0                       # Number of s/w prefetches committed
+system.cpu.commit.refs                        3356727                       # Number of memory references committed
+system.cpu.commit.loads                       2764306                       # Number of loads committed
+system.cpu.commit.membars                           0                       # Number of memory barriers committed
+system.cpu.commit.branches                     318635                       # Number of branches committed
+system.cpu.commit.vec_insts                         0                       # Number of committed Vector instructions.
+system.cpu.commit.fp_insts                    1665100                       # Number of committed floating point instructions.
+system.cpu.commit.int_insts                   9140563                       # Number of committed integer instructions.
+system.cpu.commit.function_calls                 8431                       # Number of function calls committed.
+system.cpu.commit.op_class_0::No_OpClass          146      0.00%      0.00% # Class of committed instruction
+system.cpu.commit.op_class_0::IntAlu          5759590     59.36%     59.36% # Class of committed instruction
+system.cpu.commit.op_class_0::IntMult            8214      0.08%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::IntDiv              105      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatAdd             14      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatCmp              0      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatCvt              0      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatMult             0      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatMultAcc            0      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatDiv              0      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatMisc             0      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatSqrt             0      0.00%     59.44% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdAdd             374      0.00%     59.45% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdAddAcc            0      0.00%     59.45% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdAlu           16488      0.17%     59.62% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdCmp               0      0.00%     59.62% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdCvt             128      0.00%     59.62% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdMisc          16643      0.17%     59.79% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdMult              0      0.00%     59.79% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdMultAcc            0      0.00%     59.79% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdShift           186      0.00%     59.79% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdShiftAcc            0      0.00%     59.79% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdSqrt              0      0.00%     59.79% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatAdd       266240      2.74%     62.54% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatAlu            0      0.00%     62.54% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatCmp            0      0.00%     62.54% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatCvt         8194      0.08%     62.62% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatDiv         8192      0.08%     62.71% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatMisc            0      0.00%     62.71% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatMult       262144      2.70%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatMultAcc            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdFloatSqrt            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdAes               0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdAesMix            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdSha1Hash            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdSha1Hash2            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdSha256Hash            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdSha256Hash2            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdShaSigma2            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::SimdShaSigma3            0      0.00%     65.41% # Class of committed instruction
+system.cpu.commit.op_class_0::MemRead         1957308     20.17%     85.58% # Class of committed instruction
+system.cpu.commit.op_class_0::MemWrite         313448      3.23%     88.81% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatMemRead       806998      8.32%     97.12% # Class of committed instruction
+system.cpu.commit.op_class_0::FloatMemWrite       278973      2.88%    100.00% # Class of committed instruction
+system.cpu.commit.op_class_0::IprAccess             0      0.00%    100.00% # Class of committed instruction
+system.cpu.commit.op_class_0::InstPrefetch            0      0.00%    100.00% # Class of committed instruction
+system.cpu.commit.op_class_0::total           9703385                       # Class of committed instruction
+system.cpu.commit.bw_lim_events               3500864                       # number cycles where commit BW limit reached
+system.cpu.rob.rob_reads                     25079828                       # The number of ROB reads
+system.cpu.rob.rob_writes                    19781106                       # The number of ROB writes
+system.cpu.timesIdled                             419                       # Number of times that the entire CPU went into an idle state and unscheduled itself
+system.cpu.idleCycles                           35099                       # Total number of cycles that the CPU has spent unscheduled due to idling
+system.cpu.committedInsts                     7276330                       # Number of Instructions Simulated
+system.cpu.committedOps                       9703385                       # Number of Ops (including micro ops) Simulated
+system.cpu.cpi                               2.576501                       # CPI: Cycles Per Instruction
+system.cpu.cpi_total                         2.576501                       # CPI: Total CPI of All Threads
+system.cpu.ipc                               0.388123                       # IPC: Instructions Per Cycle
+system.cpu.ipc_total                         0.388123                       # IPC: Total IPC of All Threads
+system.cpu.int_regfile_reads                 15651536                       # number of integer regfile reads
+system.cpu.int_regfile_writes                 7494426                       # number of integer regfile writes
+system.cpu.fp_regfile_reads                   1958248                       # number of floating regfile reads
+system.cpu.fp_regfile_writes                  1382225                       # number of floating regfile writes
+system.cpu.cc_regfile_reads                   2024214                       # number of cc regfile reads
+system.cpu.cc_regfile_writes                  3385818                       # number of cc regfile writes
+system.cpu.misc_regfile_reads                 4606431                       # number of misc regfile reads
+system.cpu.dcache.tags.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.dcache.tags.tagsinuse           249.558306                       # Cycle average of tags in use
+system.cpu.dcache.tags.total_refs             2781297                       # Total number of references to valid blocks.
+system.cpu.dcache.tags.sampled_refs            273552                       # Sample count of references to valid blocks.
+system.cpu.dcache.tags.avg_refs             10.167343                       # Average number of references to valid blocks.
+system.cpu.dcache.tags.warmup_cycle            170000                       # Cycle when the warmup percentage was hit.
+system.cpu.dcache.tags.occ_blocks::.cpu.data   249.558306                       # Average occupied blocks per requestor
+system.cpu.dcache.tags.occ_percent::.cpu.data     0.487419                       # Average percentage of cache occupancy
+system.cpu.dcache.tags.occ_percent::total     0.487419                       # Average percentage of cache occupancy
+system.cpu.dcache.tags.occ_task_id_blocks::1024          302                       # Occupied blocks per task id
+system.cpu.dcache.tags.age_task_id_blocks_1024::0           18                       # Occupied blocks per task id
+system.cpu.dcache.tags.age_task_id_blocks_1024::1           98                       # Occupied blocks per task id
+system.cpu.dcache.tags.age_task_id_blocks_1024::3          186                       # Occupied blocks per task id
+system.cpu.dcache.tags.occ_task_id_percent::1024     0.589844                       # Percentage of cache occupancy per task id
+system.cpu.dcache.tags.tag_accesses          22525064                       # Number of tag accesses
+system.cpu.dcache.tags.data_accesses         22525064                       # Number of data accesses
+system.cpu.dcache.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.dcache.ReadReq_hits::.cpu.data      1921091                       # number of ReadReq hits
+system.cpu.dcache.ReadReq_hits::total         1921091                       # number of ReadReq hits
+system.cpu.dcache.WriteReq_hits::.cpu.data       586653                       # number of WriteReq hits
+system.cpu.dcache.WriteReq_hits::total         586653                       # number of WriteReq hits
+system.cpu.dcache.demand_hits::.cpu.data      2507744                       # number of demand (read+write) hits
+system.cpu.dcache.demand_hits::total          2507744                       # number of demand (read+write) hits
+system.cpu.dcache.overall_hits::.cpu.data      2507744                       # number of overall hits
+system.cpu.dcache.overall_hits::total         2507744                       # number of overall hits
+system.cpu.dcache.ReadReq_misses::.cpu.data       267927                       # number of ReadReq misses
+system.cpu.dcache.ReadReq_misses::total        267927                       # number of ReadReq misses
+system.cpu.dcache.WriteReq_misses::.cpu.data         5768                       # number of WriteReq misses
+system.cpu.dcache.WriteReq_misses::total         5768                       # number of WriteReq misses
+system.cpu.dcache.demand_misses::.cpu.data       273695                       # number of demand (read+write) misses
+system.cpu.dcache.demand_misses::total         273695                       # number of demand (read+write) misses
+system.cpu.dcache.overall_misses::.cpu.data       273695                       # number of overall misses
+system.cpu.dcache.overall_misses::total        273695                       # number of overall misses
+system.cpu.dcache.ReadReq_miss_latency::.cpu.data   4286235500                       # number of ReadReq miss cycles
+system.cpu.dcache.ReadReq_miss_latency::total   4286235500                       # number of ReadReq miss cycles
+system.cpu.dcache.WriteReq_miss_latency::.cpu.data    275571000                       # number of WriteReq miss cycles
+system.cpu.dcache.WriteReq_miss_latency::total    275571000                       # number of WriteReq miss cycles
+system.cpu.dcache.demand_miss_latency::.cpu.data   4561806500                       # number of demand (read+write) miss cycles
+system.cpu.dcache.demand_miss_latency::total   4561806500                       # number of demand (read+write) miss cycles
+system.cpu.dcache.overall_miss_latency::.cpu.data   4561806500                       # number of overall miss cycles
+system.cpu.dcache.overall_miss_latency::total   4561806500                       # number of overall miss cycles
+system.cpu.dcache.ReadReq_accesses::.cpu.data      2189018                       # number of ReadReq accesses(hits+misses)
+system.cpu.dcache.ReadReq_accesses::total      2189018                       # number of ReadReq accesses(hits+misses)
+system.cpu.dcache.WriteReq_accesses::.cpu.data       592421                       # number of WriteReq accesses(hits+misses)
+system.cpu.dcache.WriteReq_accesses::total       592421                       # number of WriteReq accesses(hits+misses)
+system.cpu.dcache.demand_accesses::.cpu.data      2781439                       # number of demand (read+write) accesses
+system.cpu.dcache.demand_accesses::total      2781439                       # number of demand (read+write) accesses
+system.cpu.dcache.overall_accesses::.cpu.data      2781439                       # number of overall (read+write) accesses
+system.cpu.dcache.overall_accesses::total      2781439                       # number of overall (read+write) accesses
+system.cpu.dcache.ReadReq_miss_rate::.cpu.data     0.122396                       # miss rate for ReadReq accesses
+system.cpu.dcache.ReadReq_miss_rate::total     0.122396                       # miss rate for ReadReq accesses
+system.cpu.dcache.WriteReq_miss_rate::.cpu.data     0.009736                       # miss rate for WriteReq accesses
+system.cpu.dcache.WriteReq_miss_rate::total     0.009736                       # miss rate for WriteReq accesses
+system.cpu.dcache.demand_miss_rate::.cpu.data     0.098401                       # miss rate for demand accesses
+system.cpu.dcache.demand_miss_rate::total     0.098401                       # miss rate for demand accesses
+system.cpu.dcache.overall_miss_rate::.cpu.data     0.098401                       # miss rate for overall accesses
+system.cpu.dcache.overall_miss_rate::total     0.098401                       # miss rate for overall accesses
+system.cpu.dcache.ReadReq_avg_miss_latency::.cpu.data 15997.773647                       # average ReadReq miss latency
+system.cpu.dcache.ReadReq_avg_miss_latency::total 15997.773647                       # average ReadReq miss latency
+system.cpu.dcache.WriteReq_avg_miss_latency::.cpu.data 47775.832178                       # average WriteReq miss latency
+system.cpu.dcache.WriteReq_avg_miss_latency::total 47775.832178                       # average WriteReq miss latency
+system.cpu.dcache.demand_avg_miss_latency::.cpu.data 16667.482051                       # average overall miss latency
+system.cpu.dcache.demand_avg_miss_latency::total 16667.482051                       # average overall miss latency
+system.cpu.dcache.overall_avg_miss_latency::.cpu.data 16667.482051                       # average overall miss latency
+system.cpu.dcache.overall_avg_miss_latency::total 16667.482051                       # average overall miss latency
+system.cpu.dcache.blocked_cycles::no_mshrs          150                       # number of cycles access was blocked
+system.cpu.dcache.blocked_cycles::no_targets            0                       # number of cycles access was blocked
+system.cpu.dcache.blocked::no_mshrs                 4                       # number of cycles access was blocked
+system.cpu.dcache.blocked::no_targets               0                       # number of cycles access was blocked
+system.cpu.dcache.avg_blocked_cycles::no_mshrs    37.500000                       # average number of cycles each access was blocked
+system.cpu.dcache.avg_blocked_cycles::no_targets          nan                       # average number of cycles each access was blocked
+system.cpu.dcache.writebacks::.writebacks       233394                       # number of writebacks
+system.cpu.dcache.writebacks::total            233394                       # number of writebacks
+system.cpu.dcache.ReadReq_mshr_hits::.cpu.data          140                       # number of ReadReq MSHR hits
+system.cpu.dcache.ReadReq_mshr_hits::total          140                       # number of ReadReq MSHR hits
+system.cpu.dcache.WriteReq_mshr_hits::.cpu.data            2                       # number of WriteReq MSHR hits
+system.cpu.dcache.WriteReq_mshr_hits::total            2                       # number of WriteReq MSHR hits
+system.cpu.dcache.demand_mshr_hits::.cpu.data          142                       # number of demand (read+write) MSHR hits
+system.cpu.dcache.demand_mshr_hits::total          142                       # number of demand (read+write) MSHR hits
+system.cpu.dcache.overall_mshr_hits::.cpu.data          142                       # number of overall MSHR hits
+system.cpu.dcache.overall_mshr_hits::total          142                       # number of overall MSHR hits
+system.cpu.dcache.ReadReq_mshr_misses::.cpu.data       267787                       # number of ReadReq MSHR misses
+system.cpu.dcache.ReadReq_mshr_misses::total       267787                       # number of ReadReq MSHR misses
+system.cpu.dcache.WriteReq_mshr_misses::.cpu.data         5766                       # number of WriteReq MSHR misses
+system.cpu.dcache.WriteReq_mshr_misses::total         5766                       # number of WriteReq MSHR misses
+system.cpu.dcache.demand_mshr_misses::.cpu.data       273553                       # number of demand (read+write) MSHR misses
+system.cpu.dcache.demand_mshr_misses::total       273553                       # number of demand (read+write) MSHR misses
+system.cpu.dcache.overall_mshr_misses::.cpu.data       273553                       # number of overall MSHR misses
+system.cpu.dcache.overall_mshr_misses::total       273553                       # number of overall MSHR misses
+system.cpu.dcache.ReadReq_mshr_miss_latency::.cpu.data   4008814000                       # number of ReadReq MSHR miss cycles
+system.cpu.dcache.ReadReq_mshr_miss_latency::total   4008814000                       # number of ReadReq MSHR miss cycles
+system.cpu.dcache.WriteReq_mshr_miss_latency::.cpu.data    269725000                       # number of WriteReq MSHR miss cycles
+system.cpu.dcache.WriteReq_mshr_miss_latency::total    269725000                       # number of WriteReq MSHR miss cycles
+system.cpu.dcache.demand_mshr_miss_latency::.cpu.data   4278539000                       # number of demand (read+write) MSHR miss cycles
+system.cpu.dcache.demand_mshr_miss_latency::total   4278539000                       # number of demand (read+write) MSHR miss cycles
+system.cpu.dcache.overall_mshr_miss_latency::.cpu.data   4278539000                       # number of overall MSHR miss cycles
+system.cpu.dcache.overall_mshr_miss_latency::total   4278539000                       # number of overall MSHR miss cycles
+system.cpu.dcache.ReadReq_mshr_miss_rate::.cpu.data     0.122332                       # mshr miss rate for ReadReq accesses
+system.cpu.dcache.ReadReq_mshr_miss_rate::total     0.122332                       # mshr miss rate for ReadReq accesses
+system.cpu.dcache.WriteReq_mshr_miss_rate::.cpu.data     0.009733                       # mshr miss rate for WriteReq accesses
+system.cpu.dcache.WriteReq_mshr_miss_rate::total     0.009733                       # mshr miss rate for WriteReq accesses
+system.cpu.dcache.demand_mshr_miss_rate::.cpu.data     0.098349                       # mshr miss rate for demand accesses
+system.cpu.dcache.demand_mshr_miss_rate::total     0.098349                       # mshr miss rate for demand accesses
+system.cpu.dcache.overall_mshr_miss_rate::.cpu.data     0.098349                       # mshr miss rate for overall accesses
+system.cpu.dcache.overall_mshr_miss_rate::total     0.098349                       # mshr miss rate for overall accesses
+system.cpu.dcache.ReadReq_avg_mshr_miss_latency::.cpu.data 14970.159119                       # average ReadReq mshr miss latency
+system.cpu.dcache.ReadReq_avg_mshr_miss_latency::total 14970.159119                       # average ReadReq mshr miss latency
+system.cpu.dcache.WriteReq_avg_mshr_miss_latency::.cpu.data 46778.529310                       # average WriteReq mshr miss latency
+system.cpu.dcache.WriteReq_avg_mshr_miss_latency::total 46778.529310                       # average WriteReq mshr miss latency
+system.cpu.dcache.demand_avg_mshr_miss_latency::.cpu.data 15640.621744                       # average overall mshr miss latency
+system.cpu.dcache.demand_avg_mshr_miss_latency::total 15640.621744                       # average overall mshr miss latency
+system.cpu.dcache.overall_avg_mshr_miss_latency::.cpu.data 15640.621744                       # average overall mshr miss latency
+system.cpu.dcache.overall_avg_mshr_miss_latency::total 15640.621744                       # average overall mshr miss latency
+system.cpu.dcache.replacements                 273250                       # number of replacements
+system.cpu.icache.tags.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.icache.tags.tagsinuse           388.515392                       # Cycle average of tags in use
+system.cpu.icache.tags.total_refs              886120                       # Total number of references to valid blocks.
+system.cpu.icache.tags.sampled_refs               759                       # Sample count of references to valid blocks.
+system.cpu.icache.tags.avg_refs           1167.483531                       # Average number of references to valid blocks.
+system.cpu.icache.tags.warmup_cycle             82000                       # Cycle when the warmup percentage was hit.
+system.cpu.icache.tags.occ_blocks::.cpu.inst   388.515392                       # Average occupied blocks per requestor
+system.cpu.icache.tags.occ_percent::.cpu.inst     0.758819                       # Average percentage of cache occupancy
+system.cpu.icache.tags.occ_percent::total     0.758819                       # Average percentage of cache occupancy
+system.cpu.icache.tags.occ_task_id_blocks::1024          511                       # Occupied blocks per task id
+system.cpu.icache.tags.age_task_id_blocks_1024::0          114                       # Occupied blocks per task id
+system.cpu.icache.tags.age_task_id_blocks_1024::1          228                       # Occupied blocks per task id
+system.cpu.icache.tags.age_task_id_blocks_1024::2            2                       # Occupied blocks per task id
+system.cpu.icache.tags.age_task_id_blocks_1024::3          167                       # Occupied blocks per task id
+system.cpu.icache.tags.occ_task_id_percent::1024     0.998047                       # Percentage of cache occupancy per task id
+system.cpu.icache.tags.tag_accesses           7091255                       # Number of tag accesses
+system.cpu.icache.tags.data_accesses          7091255                       # Number of data accesses
+system.cpu.icache.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.cpu.icache.ReadReq_hits::.cpu.inst       885361                       # number of ReadReq hits
+system.cpu.icache.ReadReq_hits::total          885361                       # number of ReadReq hits
+system.cpu.icache.demand_hits::.cpu.inst       885361                       # number of demand (read+write) hits
+system.cpu.icache.demand_hits::total           885361                       # number of demand (read+write) hits
+system.cpu.icache.overall_hits::.cpu.inst       885361                       # number of overall hits
+system.cpu.icache.overall_hits::total          885361                       # number of overall hits
+system.cpu.icache.ReadReq_misses::.cpu.inst          951                       # number of ReadReq misses
+system.cpu.icache.ReadReq_misses::total           951                       # number of ReadReq misses
+system.cpu.icache.demand_misses::.cpu.inst          951                       # number of demand (read+write) misses
+system.cpu.icache.demand_misses::total            951                       # number of demand (read+write) misses
+system.cpu.icache.overall_misses::.cpu.inst          951                       # number of overall misses
+system.cpu.icache.overall_misses::total           951                       # number of overall misses
+system.cpu.icache.ReadReq_miss_latency::.cpu.inst     81821500                       # number of ReadReq miss cycles
+system.cpu.icache.ReadReq_miss_latency::total     81821500                       # number of ReadReq miss cycles
+system.cpu.icache.demand_miss_latency::.cpu.inst     81821500                       # number of demand (read+write) miss cycles
+system.cpu.icache.demand_miss_latency::total     81821500                       # number of demand (read+write) miss cycles
+system.cpu.icache.overall_miss_latency::.cpu.inst     81821500                       # number of overall miss cycles
+system.cpu.icache.overall_miss_latency::total     81821500                       # number of overall miss cycles
+system.cpu.icache.ReadReq_accesses::.cpu.inst       886312                       # number of ReadReq accesses(hits+misses)
+system.cpu.icache.ReadReq_accesses::total       886312                       # number of ReadReq accesses(hits+misses)
+system.cpu.icache.demand_accesses::.cpu.inst       886312                       # number of demand (read+write) accesses
+system.cpu.icache.demand_accesses::total       886312                       # number of demand (read+write) accesses
+system.cpu.icache.overall_accesses::.cpu.inst       886312                       # number of overall (read+write) accesses
+system.cpu.icache.overall_accesses::total       886312                       # number of overall (read+write) accesses
+system.cpu.icache.ReadReq_miss_rate::.cpu.inst     0.001073                       # miss rate for ReadReq accesses
+system.cpu.icache.ReadReq_miss_rate::total     0.001073                       # miss rate for ReadReq accesses
+system.cpu.icache.demand_miss_rate::.cpu.inst     0.001073                       # miss rate for demand accesses
+system.cpu.icache.demand_miss_rate::total     0.001073                       # miss rate for demand accesses
+system.cpu.icache.overall_miss_rate::.cpu.inst     0.001073                       # miss rate for overall accesses
+system.cpu.icache.overall_miss_rate::total     0.001073                       # miss rate for overall accesses
+system.cpu.icache.ReadReq_avg_miss_latency::.cpu.inst 86037.329127                       # average ReadReq miss latency
+system.cpu.icache.ReadReq_avg_miss_latency::total 86037.329127                       # average ReadReq miss latency
+system.cpu.icache.demand_avg_miss_latency::.cpu.inst 86037.329127                       # average overall miss latency
+system.cpu.icache.demand_avg_miss_latency::total 86037.329127                       # average overall miss latency
+system.cpu.icache.overall_avg_miss_latency::.cpu.inst 86037.329127                       # average overall miss latency
+system.cpu.icache.overall_avg_miss_latency::total 86037.329127                       # average overall miss latency
+system.cpu.icache.blocked_cycles::no_mshrs          293                       # number of cycles access was blocked
+system.cpu.icache.blocked_cycles::no_targets            0                       # number of cycles access was blocked
+system.cpu.icache.blocked::no_mshrs                 3                       # number of cycles access was blocked
+system.cpu.icache.blocked::no_targets               0                       # number of cycles access was blocked
+system.cpu.icache.avg_blocked_cycles::no_mshrs    97.666667                       # average number of cycles each access was blocked
+system.cpu.icache.avg_blocked_cycles::no_targets          nan                       # average number of cycles each access was blocked
+system.cpu.icache.ReadReq_mshr_hits::.cpu.inst          191                       # number of ReadReq MSHR hits
+system.cpu.icache.ReadReq_mshr_hits::total          191                       # number of ReadReq MSHR hits
+system.cpu.icache.demand_mshr_hits::.cpu.inst          191                       # number of demand (read+write) MSHR hits
+system.cpu.icache.demand_mshr_hits::total          191                       # number of demand (read+write) MSHR hits
+system.cpu.icache.overall_mshr_hits::.cpu.inst          191                       # number of overall MSHR hits
+system.cpu.icache.overall_mshr_hits::total          191                       # number of overall MSHR hits
+system.cpu.icache.ReadReq_mshr_misses::.cpu.inst          760                       # number of ReadReq MSHR misses
+system.cpu.icache.ReadReq_mshr_misses::total          760                       # number of ReadReq MSHR misses
+system.cpu.icache.demand_mshr_misses::.cpu.inst          760                       # number of demand (read+write) MSHR misses
+system.cpu.icache.demand_mshr_misses::total          760                       # number of demand (read+write) MSHR misses
+system.cpu.icache.overall_mshr_misses::.cpu.inst          760                       # number of overall MSHR misses
+system.cpu.icache.overall_mshr_misses::total          760                       # number of overall MSHR misses
+system.cpu.icache.ReadReq_mshr_miss_latency::.cpu.inst     63334000                       # number of ReadReq MSHR miss cycles
+system.cpu.icache.ReadReq_mshr_miss_latency::total     63334000                       # number of ReadReq MSHR miss cycles
+system.cpu.icache.demand_mshr_miss_latency::.cpu.inst     63334000                       # number of demand (read+write) MSHR miss cycles
+system.cpu.icache.demand_mshr_miss_latency::total     63334000                       # number of demand (read+write) MSHR miss cycles
+system.cpu.icache.overall_mshr_miss_latency::.cpu.inst     63334000                       # number of overall MSHR miss cycles
+system.cpu.icache.overall_mshr_miss_latency::total     63334000                       # number of overall MSHR miss cycles
+system.cpu.icache.ReadReq_mshr_miss_rate::.cpu.inst     0.000857                       # mshr miss rate for ReadReq accesses
+system.cpu.icache.ReadReq_mshr_miss_rate::total     0.000857                       # mshr miss rate for ReadReq accesses
+system.cpu.icache.demand_mshr_miss_rate::.cpu.inst     0.000857                       # mshr miss rate for demand accesses
+system.cpu.icache.demand_mshr_miss_rate::total     0.000857                       # mshr miss rate for demand accesses
+system.cpu.icache.overall_mshr_miss_rate::.cpu.inst     0.000857                       # mshr miss rate for overall accesses
+system.cpu.icache.overall_mshr_miss_rate::total     0.000857                       # mshr miss rate for overall accesses
+system.cpu.icache.ReadReq_avg_mshr_miss_latency::.cpu.inst 83334.210526                       # average ReadReq mshr miss latency
+system.cpu.icache.ReadReq_avg_mshr_miss_latency::total 83334.210526                       # average ReadReq mshr miss latency
+system.cpu.icache.demand_avg_mshr_miss_latency::.cpu.inst 83334.210526                       # average overall mshr miss latency
+system.cpu.icache.demand_avg_mshr_miss_latency::total 83334.210526                       # average overall mshr miss latency
+system.cpu.icache.overall_avg_mshr_miss_latency::.cpu.inst 83334.210526                       # average overall mshr miss latency
+system.cpu.icache.overall_avg_mshr_miss_latency::total 83334.210526                       # average overall mshr miss latency
+system.cpu.icache.replacements                    248                       # number of replacements
+system.l2bus.snoop_filter.tot_requests         547811                       # Total number of requests made to the snoop filter.
+system.l2bus.snoop_filter.hit_single_requests       273502                       # Number of requests hitting in the snoop filter with a single holder of the requested data.
+system.l2bus.snoop_filter.hit_multi_requests            0                       # Number of requests hitting in the snoop filter with multiple (>1) holders of the requested data.
+system.l2bus.snoop_filter.tot_snoops               46                       # Total number of snoops made to the snoop filter.
+system.l2bus.snoop_filter.hit_single_snoops           46                       # Number of snoops hitting in the snoop filter with a single holder of the requested data.
+system.l2bus.snoop_filter.hit_multi_snoops            0                       # Number of snoops hitting in the snoop filter with multiple (>1) holders of the requested data.
+system.l2bus.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.l2bus.trans_dist::ReadResp              268546                       # Transaction distribution
+system.l2bus.trans_dist::WritebackDirty        278056                       # Transaction distribution
+system.l2bus.trans_dist::CleanEvict             40156                       # Transaction distribution
+system.l2bus.trans_dist::UpgradeReq                 1                       # Transaction distribution
+system.l2bus.trans_dist::ReadExReq               5765                       # Transaction distribution
+system.l2bus.trans_dist::ReadExResp              5765                       # Transaction distribution
+system.l2bus.trans_dist::ReadSharedReq         268547                       # Transaction distribution
+system.l2bus.pkt_count_system.cpu.icache.mem_side::system.l2cache.cpu_side         1767                       # Packet count per connected master and slave (bytes)
+system.l2bus.pkt_count_system.cpu.dcache.mem_side::system.l2cache.cpu_side       820355                       # Packet count per connected master and slave (bytes)
+system.l2bus.pkt_count::total                  822122                       # Packet count per connected master and slave (bytes)
+system.l2bus.pkt_size_system.cpu.icache.mem_side::system.l2cache.cpu_side        48576                       # Cumulative packet size per connected master and slave (bytes)
+system.l2bus.pkt_size_system.cpu.dcache.mem_side::system.l2cache.cpu_side     32444544                       # Cumulative packet size per connected master and slave (bytes)
+system.l2bus.pkt_size::total                 32493120                       # Cumulative packet size per connected master and slave (bytes)
+system.l2bus.snoops                             44714                       # Total snoops (count)
+system.l2bus.snoopTraffic                     2858368                       # Total snoop traffic (bytes)
+system.l2bus.snoop_fanout::samples             319027                       # Request fanout histogram
+system.l2bus.snoop_fanout::mean              0.000154                       # Request fanout histogram
+system.l2bus.snoop_fanout::stdev             0.012392                       # Request fanout histogram
+system.l2bus.snoop_fanout::underflows               0      0.00%      0.00% # Request fanout histogram
+system.l2bus.snoop_fanout::0                   318978     99.98%     99.98% # Request fanout histogram
+system.l2bus.snoop_fanout::1                       49      0.02%    100.00% # Request fanout histogram
+system.l2bus.snoop_fanout::2                        0      0.00%    100.00% # Request fanout histogram
+system.l2bus.snoop_fanout::overflows                0      0.00%    100.00% # Request fanout histogram
+system.l2bus.snoop_fanout::min_value                0                       # Request fanout histogram
+system.l2bus.snoop_fanout::max_value                1                       # Request fanout histogram
+system.l2bus.snoop_fanout::total               319027                       # Request fanout histogram
+system.l2bus.reqLayer0.occupancy            740693500                       # Layer occupancy (ticks)
+system.l2bus.reqLayer0.utilization                7.9                       # Layer utilization (%)
+system.l2bus.respLayer0.occupancy             1897500                       # Layer occupancy (ticks)
+system.l2bus.respLayer0.utilization               0.0                       # Layer utilization (%)
+system.l2bus.respLayer1.occupancy           683880000                       # Layer occupancy (ticks)
+system.l2bus.respLayer1.utilization               7.3                       # Layer utilization (%)
+system.l2cache.tags.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.l2cache.tags.tagsinuse             1047.982881                       # Cycle average of tags in use
+system.l2cache.tags.total_refs                 507705                       # Total number of references to valid blocks.
+system.l2cache.tags.sampled_refs                46125                       # Sample count of references to valid blocks.
+system.l2cache.tags.avg_refs                11.007154                       # Average number of references to valid blocks.
+system.l2cache.tags.warmup_cycle                79000                       # Cycle when the warmup percentage was hit.
+system.l2cache.tags.occ_blocks::.cpu.inst   354.297450                       # Average occupied blocks per requestor
+system.l2cache.tags.occ_blocks::.cpu.data   693.685431                       # Average occupied blocks per requestor
+system.l2cache.tags.occ_percent::.cpu.inst     0.086498                       # Average percentage of cache occupancy
+system.l2cache.tags.occ_percent::.cpu.data     0.169357                       # Average percentage of cache occupancy
+system.l2cache.tags.occ_percent::total       0.255855                       # Average percentage of cache occupancy
+system.l2cache.tags.occ_task_id_blocks::1024         1411                       # Occupied blocks per task id
+system.l2cache.tags.age_task_id_blocks_1024::0          126                       # Occupied blocks per task id
+system.l2cache.tags.age_task_id_blocks_1024::1          722                       # Occupied blocks per task id
+system.l2cache.tags.age_task_id_blocks_1024::2           23                       # Occupied blocks per task id
+system.l2cache.tags.age_task_id_blocks_1024::3          540                       # Occupied blocks per task id
+system.l2cache.tags.occ_task_id_percent::1024     0.344482                       # Percentage of cache occupancy per task id
+system.l2cache.tags.tag_accesses              4107773                       # Number of tag accesses
+system.l2cache.tags.data_accesses             4107773                       # Number of data accesses
+system.l2cache.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.l2cache.WritebackDirty_hits::.writebacks       233394                       # number of WritebackDirty hits
+system.l2cache.WritebackDirty_hits::total       233394                       # number of WritebackDirty hits
+system.l2cache.ReadExReq_hits::.cpu.data          424                       # number of ReadExReq hits
+system.l2cache.ReadExReq_hits::total              424                       # number of ReadExReq hits
+system.l2cache.ReadSharedReq_hits::.cpu.inst            8                       # number of ReadSharedReq hits
+system.l2cache.ReadSharedReq_hits::.cpu.data       227754                       # number of ReadSharedReq hits
+system.l2cache.ReadSharedReq_hits::total       227762                       # number of ReadSharedReq hits
+system.l2cache.demand_hits::.cpu.inst               8                       # number of demand (read+write) hits
+system.l2cache.demand_hits::.cpu.data          228178                       # number of demand (read+write) hits
+system.l2cache.demand_hits::total              228186                       # number of demand (read+write) hits
+system.l2cache.overall_hits::.cpu.inst              8                       # number of overall hits
+system.l2cache.overall_hits::.cpu.data         228178                       # number of overall hits
+system.l2cache.overall_hits::total             228186                       # number of overall hits
+system.l2cache.ReadExReq_misses::.cpu.data         5341                       # number of ReadExReq misses
+system.l2cache.ReadExReq_misses::total           5341                       # number of ReadExReq misses
+system.l2cache.ReadSharedReq_misses::.cpu.inst          752                       # number of ReadSharedReq misses
+system.l2cache.ReadSharedReq_misses::.cpu.data        40033                       # number of ReadSharedReq misses
+system.l2cache.ReadSharedReq_misses::total        40785                       # number of ReadSharedReq misses
+system.l2cache.demand_misses::.cpu.inst           752                       # number of demand (read+write) misses
+system.l2cache.demand_misses::.cpu.data         45374                       # number of demand (read+write) misses
+system.l2cache.demand_misses::total             46126                       # number of demand (read+write) misses
+system.l2cache.overall_misses::.cpu.inst          752                       # number of overall misses
+system.l2cache.overall_misses::.cpu.data        45374                       # number of overall misses
+system.l2cache.overall_misses::total            46126                       # number of overall misses
+system.l2cache.ReadExReq_miss_latency::.cpu.data    255738000                       # number of ReadExReq miss cycles
+system.l2cache.ReadExReq_miss_latency::total    255738000                       # number of ReadExReq miss cycles
+system.l2cache.ReadSharedReq_miss_latency::.cpu.inst     62112000                       # number of ReadSharedReq miss cycles
+system.l2cache.ReadSharedReq_miss_latency::.cpu.data   1329589500                       # number of ReadSharedReq miss cycles
+system.l2cache.ReadSharedReq_miss_latency::total   1391701500                       # number of ReadSharedReq miss cycles
+system.l2cache.demand_miss_latency::.cpu.inst     62112000                       # number of demand (read+write) miss cycles
+system.l2cache.demand_miss_latency::.cpu.data   1585327500                       # number of demand (read+write) miss cycles
+system.l2cache.demand_miss_latency::total   1647439500                       # number of demand (read+write) miss cycles
+system.l2cache.overall_miss_latency::.cpu.inst     62112000                       # number of overall miss cycles
+system.l2cache.overall_miss_latency::.cpu.data   1585327500                       # number of overall miss cycles
+system.l2cache.overall_miss_latency::total   1647439500                       # number of overall miss cycles
+system.l2cache.WritebackDirty_accesses::.writebacks       233394                       # number of WritebackDirty accesses(hits+misses)
+system.l2cache.WritebackDirty_accesses::total       233394                       # number of WritebackDirty accesses(hits+misses)
+system.l2cache.ReadExReq_accesses::.cpu.data         5765                       # number of ReadExReq accesses(hits+misses)
+system.l2cache.ReadExReq_accesses::total         5765                       # number of ReadExReq accesses(hits+misses)
+system.l2cache.ReadSharedReq_accesses::.cpu.inst          760                       # number of ReadSharedReq accesses(hits+misses)
+system.l2cache.ReadSharedReq_accesses::.cpu.data       267787                       # number of ReadSharedReq accesses(hits+misses)
+system.l2cache.ReadSharedReq_accesses::total       268547                       # number of ReadSharedReq accesses(hits+misses)
+system.l2cache.demand_accesses::.cpu.inst          760                       # number of demand (read+write) accesses
+system.l2cache.demand_accesses::.cpu.data       273552                       # number of demand (read+write) accesses
+system.l2cache.demand_accesses::total          274312                       # number of demand (read+write) accesses
+system.l2cache.overall_accesses::.cpu.inst          760                       # number of overall (read+write) accesses
+system.l2cache.overall_accesses::.cpu.data       273552                       # number of overall (read+write) accesses
+system.l2cache.overall_accesses::total         274312                       # number of overall (read+write) accesses
+system.l2cache.ReadExReq_miss_rate::.cpu.data     0.926453                       # miss rate for ReadExReq accesses
+system.l2cache.ReadExReq_miss_rate::total     0.926453                       # miss rate for ReadExReq accesses
+system.l2cache.ReadSharedReq_miss_rate::.cpu.inst     0.989474                       # miss rate for ReadSharedReq accesses
+system.l2cache.ReadSharedReq_miss_rate::.cpu.data     0.149496                       # miss rate for ReadSharedReq accesses
+system.l2cache.ReadSharedReq_miss_rate::total     0.151873                       # miss rate for ReadSharedReq accesses
+system.l2cache.demand_miss_rate::.cpu.inst     0.989474                       # miss rate for demand accesses
+system.l2cache.demand_miss_rate::.cpu.data     0.165870                       # miss rate for demand accesses
+system.l2cache.demand_miss_rate::total       0.168152                       # miss rate for demand accesses
+system.l2cache.overall_miss_rate::.cpu.inst     0.989474                       # miss rate for overall accesses
+system.l2cache.overall_miss_rate::.cpu.data     0.165870                       # miss rate for overall accesses
+system.l2cache.overall_miss_rate::total      0.168152                       # miss rate for overall accesses
+system.l2cache.ReadExReq_avg_miss_latency::.cpu.data 47882.044561                       # average ReadExReq miss latency
+system.l2cache.ReadExReq_avg_miss_latency::total 47882.044561                       # average ReadExReq miss latency
+system.l2cache.ReadSharedReq_avg_miss_latency::.cpu.inst 82595.744681                       # average ReadSharedReq miss latency
+system.l2cache.ReadSharedReq_avg_miss_latency::.cpu.data 33212.337322                       # average ReadSharedReq miss latency
+system.l2cache.ReadSharedReq_avg_miss_latency::total 34122.876057                       # average ReadSharedReq miss latency
+system.l2cache.demand_avg_miss_latency::.cpu.inst 82595.744681                       # average overall miss latency
+system.l2cache.demand_avg_miss_latency::.cpu.data 34939.117116                       # average overall miss latency
+system.l2cache.demand_avg_miss_latency::total 35716.071196                       # average overall miss latency
+system.l2cache.overall_avg_miss_latency::.cpu.inst 82595.744681                       # average overall miss latency
+system.l2cache.overall_avg_miss_latency::.cpu.data 34939.117116                       # average overall miss latency
+system.l2cache.overall_avg_miss_latency::total 35716.071196                       # average overall miss latency
+system.l2cache.blocked_cycles::no_mshrs             0                       # number of cycles access was blocked
+system.l2cache.blocked_cycles::no_targets            0                       # number of cycles access was blocked
+system.l2cache.blocked::no_mshrs                    0                       # number of cycles access was blocked
+system.l2cache.blocked::no_targets                  0                       # number of cycles access was blocked
+system.l2cache.avg_blocked_cycles::no_mshrs          nan                       # average number of cycles each access was blocked
+system.l2cache.avg_blocked_cycles::no_targets          nan                       # average number of cycles each access was blocked
+system.l2cache.writebacks::.writebacks          44662                       # number of writebacks
+system.l2cache.writebacks::total                44662                       # number of writebacks
+system.l2cache.ReadExReq_mshr_misses::.cpu.data         5341                       # number of ReadExReq MSHR misses
+system.l2cache.ReadExReq_mshr_misses::total         5341                       # number of ReadExReq MSHR misses
+system.l2cache.ReadSharedReq_mshr_misses::.cpu.inst          752                       # number of ReadSharedReq MSHR misses
+system.l2cache.ReadSharedReq_mshr_misses::.cpu.data        40033                       # number of ReadSharedReq MSHR misses
+system.l2cache.ReadSharedReq_mshr_misses::total        40785                       # number of ReadSharedReq MSHR misses
+system.l2cache.demand_mshr_misses::.cpu.inst          752                       # number of demand (read+write) MSHR misses
+system.l2cache.demand_mshr_misses::.cpu.data        45374                       # number of demand (read+write) MSHR misses
+system.l2cache.demand_mshr_misses::total        46126                       # number of demand (read+write) MSHR misses
+system.l2cache.overall_mshr_misses::.cpu.inst          752                       # number of overall MSHR misses
+system.l2cache.overall_mshr_misses::.cpu.data        45374                       # number of overall MSHR misses
+system.l2cache.overall_mshr_misses::total        46126                       # number of overall MSHR misses
+system.l2cache.ReadExReq_mshr_miss_latency::.cpu.data    245056000                       # number of ReadExReq MSHR miss cycles
+system.l2cache.ReadExReq_mshr_miss_latency::total    245056000                       # number of ReadExReq MSHR miss cycles
+system.l2cache.ReadSharedReq_mshr_miss_latency::.cpu.inst     60610000                       # number of ReadSharedReq MSHR miss cycles
+system.l2cache.ReadSharedReq_mshr_miss_latency::.cpu.data   1249523500                       # number of ReadSharedReq MSHR miss cycles
+system.l2cache.ReadSharedReq_mshr_miss_latency::total   1310133500                       # number of ReadSharedReq MSHR miss cycles
+system.l2cache.demand_mshr_miss_latency::.cpu.inst     60610000                       # number of demand (read+write) MSHR miss cycles
+system.l2cache.demand_mshr_miss_latency::.cpu.data   1494579500                       # number of demand (read+write) MSHR miss cycles
+system.l2cache.demand_mshr_miss_latency::total   1555189500                       # number of demand (read+write) MSHR miss cycles
+system.l2cache.overall_mshr_miss_latency::.cpu.inst     60610000                       # number of overall MSHR miss cycles
+system.l2cache.overall_mshr_miss_latency::.cpu.data   1494579500                       # number of overall MSHR miss cycles
+system.l2cache.overall_mshr_miss_latency::total   1555189500                       # number of overall MSHR miss cycles
+system.l2cache.ReadExReq_mshr_miss_rate::.cpu.data     0.926453                       # mshr miss rate for ReadExReq accesses
+system.l2cache.ReadExReq_mshr_miss_rate::total     0.926453                       # mshr miss rate for ReadExReq accesses
+system.l2cache.ReadSharedReq_mshr_miss_rate::.cpu.inst     0.989474                       # mshr miss rate for ReadSharedReq accesses
+system.l2cache.ReadSharedReq_mshr_miss_rate::.cpu.data     0.149496                       # mshr miss rate for ReadSharedReq accesses
+system.l2cache.ReadSharedReq_mshr_miss_rate::total     0.151873                       # mshr miss rate for ReadSharedReq accesses
+system.l2cache.demand_mshr_miss_rate::.cpu.inst     0.989474                       # mshr miss rate for demand accesses
+system.l2cache.demand_mshr_miss_rate::.cpu.data     0.165870                       # mshr miss rate for demand accesses
+system.l2cache.demand_mshr_miss_rate::total     0.168152                       # mshr miss rate for demand accesses
+system.l2cache.overall_mshr_miss_rate::.cpu.inst     0.989474                       # mshr miss rate for overall accesses
+system.l2cache.overall_mshr_miss_rate::.cpu.data     0.165870                       # mshr miss rate for overall accesses
+system.l2cache.overall_mshr_miss_rate::total     0.168152                       # mshr miss rate for overall accesses
+system.l2cache.ReadExReq_avg_mshr_miss_latency::.cpu.data 45882.044561                       # average ReadExReq mshr miss latency
+system.l2cache.ReadExReq_avg_mshr_miss_latency::total 45882.044561                       # average ReadExReq mshr miss latency
+system.l2cache.ReadSharedReq_avg_mshr_miss_latency::.cpu.inst 80598.404255                       # average ReadSharedReq mshr miss latency
+system.l2cache.ReadSharedReq_avg_mshr_miss_latency::.cpu.data 31212.337322                       # average ReadSharedReq mshr miss latency
+system.l2cache.ReadSharedReq_avg_mshr_miss_latency::total 32122.925095                       # average ReadSharedReq mshr miss latency
+system.l2cache.demand_avg_mshr_miss_latency::.cpu.inst 80598.404255                       # average overall mshr miss latency
+system.l2cache.demand_avg_mshr_miss_latency::.cpu.data 32939.117116                       # average overall mshr miss latency
+system.l2cache.demand_avg_mshr_miss_latency::total 33716.114556                       # average overall mshr miss latency
+system.l2cache.overall_avg_mshr_miss_latency::.cpu.inst 80598.404255                       # average overall mshr miss latency
+system.l2cache.overall_avg_mshr_miss_latency::.cpu.data 32939.117116                       # average overall mshr miss latency
+system.l2cache.overall_avg_mshr_miss_latency::total 33716.114556                       # average overall mshr miss latency
+system.l2cache.replacements                     44714                       # number of replacements
+system.l3bus.snoop_filter.tot_requests          90793                       # Total number of requests made to the snoop filter.
+system.l3bus.snoop_filter.hit_single_requests        44669                       # Number of requests hitting in the snoop filter with a single holder of the requested data.
+system.l3bus.snoop_filter.hit_multi_requests            0                       # Number of requests hitting in the snoop filter with multiple (>1) holders of the requested data.
+system.l3bus.snoop_filter.tot_snoops                0                       # Total number of snoops made to the snoop filter.
+system.l3bus.snoop_filter.hit_single_snoops            0                       # Number of snoops hitting in the snoop filter with a single holder of the requested data.
+system.l3bus.snoop_filter.hit_multi_snoops            0                       # Number of snoops hitting in the snoop filter with multiple (>1) holders of the requested data.
+system.l3bus.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.l3bus.trans_dist::ReadResp               40784                       # Transaction distribution
+system.l3bus.trans_dist::WritebackDirty         44662                       # Transaction distribution
+system.l3bus.trans_dist::CleanEvict                 6                       # Transaction distribution
+system.l3bus.trans_dist::ReadExReq               5341                       # Transaction distribution
+system.l3bus.trans_dist::ReadExResp              5341                       # Transaction distribution
+system.l3bus.trans_dist::ReadSharedReq          40784                       # Transaction distribution
+system.l3bus.pkt_count_system.l2cache.mem_side::system.l3cache.cpu_side       136918                       # Packet count per connected master and slave (bytes)
+system.l3bus.pkt_size_system.l2cache.mem_side::system.l3cache.cpu_side      5810368                       # Cumulative packet size per connected master and slave (bytes)
+system.l3bus.snoops                                 0                       # Total snoops (count)
+system.l3bus.snoopTraffic                           0                       # Total snoop traffic (bytes)
+system.l3bus.snoop_fanout::samples              46125                       # Request fanout histogram
+system.l3bus.snoop_fanout::mean                     0                       # Request fanout histogram
+system.l3bus.snoop_fanout::stdev                    0                       # Request fanout histogram
+system.l3bus.snoop_fanout::underflows               0      0.00%      0.00% # Request fanout histogram
+system.l3bus.snoop_fanout::0                    46125    100.00%    100.00% # Request fanout histogram
+system.l3bus.snoop_fanout::1                        0      0.00%    100.00% # Request fanout histogram
+system.l3bus.snoop_fanout::overflows                0      0.00%    100.00% # Request fanout histogram
+system.l3bus.snoop_fanout::min_value                0                       # Request fanout histogram
+system.l3bus.snoop_fanout::max_value                0                       # Request fanout histogram
+system.l3bus.snoop_fanout::total                46125                       # Request fanout histogram
+system.l3bus.reqLayer0.occupancy            134720500                       # Layer occupancy (ticks)
+system.l3bus.reqLayer0.utilization                1.4                       # Layer utilization (%)
+system.l3bus.respLayer0.occupancy           115312500                       # Layer occupancy (ticks)
+system.l3bus.respLayer0.utilization               1.2                       # Layer utilization (%)
+system.l3cache.tags.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.l3cache.tags.tagsinuse             2112.540677                       # Cycle average of tags in use
+system.l3cache.tags.total_refs                  90787                       # Total number of references to valid blocks.
+system.l3cache.tags.sampled_refs                 2557                       # Sample count of references to valid blocks.
+system.l3cache.tags.avg_refs                35.505280                       # Average number of references to valid blocks.
+system.l3cache.tags.warmup_cycle                76000                       # Cycle when the warmup percentage was hit.
+system.l3cache.tags.occ_blocks::.cpu.inst   401.749536                       # Average occupied blocks per requestor
+system.l3cache.tags.occ_blocks::.cpu.data  1710.791141                       # Average occupied blocks per requestor
+system.l3cache.tags.occ_percent::.cpu.inst     0.012260                       # Average percentage of cache occupancy
+system.l3cache.tags.occ_percent::.cpu.data     0.052209                       # Average percentage of cache occupancy
+system.l3cache.tags.occ_percent::total       0.064470                       # Average percentage of cache occupancy
+system.l3cache.tags.occ_task_id_blocks::1024         2557                       # Occupied blocks per task id
+system.l3cache.tags.age_task_id_blocks_1024::0          124                       # Occupied blocks per task id
+system.l3cache.tags.age_task_id_blocks_1024::1          292                       # Occupied blocks per task id
+system.l3cache.tags.age_task_id_blocks_1024::2            2                       # Occupied blocks per task id
+system.l3cache.tags.age_task_id_blocks_1024::3         2139                       # Occupied blocks per task id
+system.l3cache.tags.occ_task_id_percent::1024     0.078033                       # Percentage of cache occupancy per task id
+system.l3cache.tags.tag_accesses              1455149                       # Number of tag accesses
+system.l3cache.tags.data_accesses             1455149                       # Number of data accesses
+system.l3cache.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.l3cache.WritebackDirty_hits::.writebacks        44662                       # number of WritebackDirty hits
+system.l3cache.WritebackDirty_hits::total        44662                       # number of WritebackDirty hits
+system.l3cache.ReadExReq_hits::.cpu.data         3672                       # number of ReadExReq hits
+system.l3cache.ReadExReq_hits::total             3672                       # number of ReadExReq hits
+system.l3cache.ReadSharedReq_hits::.cpu.data        39896                       # number of ReadSharedReq hits
+system.l3cache.ReadSharedReq_hits::total        39896                       # number of ReadSharedReq hits
+system.l3cache.demand_hits::.cpu.data           43568                       # number of demand (read+write) hits
+system.l3cache.demand_hits::total               43568                       # number of demand (read+write) hits
+system.l3cache.overall_hits::.cpu.data          43568                       # number of overall hits
+system.l3cache.overall_hits::total              43568                       # number of overall hits
+system.l3cache.ReadExReq_misses::.cpu.data         1669                       # number of ReadExReq misses
+system.l3cache.ReadExReq_misses::total           1669                       # number of ReadExReq misses
+system.l3cache.ReadSharedReq_misses::.cpu.inst          751                       # number of ReadSharedReq misses
+system.l3cache.ReadSharedReq_misses::.cpu.data          137                       # number of ReadSharedReq misses
+system.l3cache.ReadSharedReq_misses::total          888                       # number of ReadSharedReq misses
+system.l3cache.demand_misses::.cpu.inst           751                       # number of demand (read+write) misses
+system.l3cache.demand_misses::.cpu.data          1806                       # number of demand (read+write) misses
+system.l3cache.demand_misses::total              2557                       # number of demand (read+write) misses
+system.l3cache.overall_misses::.cpu.inst          751                       # number of overall misses
+system.l3cache.overall_misses::.cpu.data         1806                       # number of overall misses
+system.l3cache.overall_misses::total             2557                       # number of overall misses
+system.l3cache.ReadExReq_miss_latency::.cpu.data    116203000                       # number of ReadExReq miss cycles
+system.l3cache.ReadExReq_miss_latency::total    116203000                       # number of ReadExReq miss cycles
+system.l3cache.ReadSharedReq_miss_latency::.cpu.inst     53848500                       # number of ReadSharedReq miss cycles
+system.l3cache.ReadSharedReq_miss_latency::.cpu.data     11512000                       # number of ReadSharedReq miss cycles
+system.l3cache.ReadSharedReq_miss_latency::total     65360500                       # number of ReadSharedReq miss cycles
+system.l3cache.demand_miss_latency::.cpu.inst     53848500                       # number of demand (read+write) miss cycles
+system.l3cache.demand_miss_latency::.cpu.data    127715000                       # number of demand (read+write) miss cycles
+system.l3cache.demand_miss_latency::total    181563500                       # number of demand (read+write) miss cycles
+system.l3cache.overall_miss_latency::.cpu.inst     53848500                       # number of overall miss cycles
+system.l3cache.overall_miss_latency::.cpu.data    127715000                       # number of overall miss cycles
+system.l3cache.overall_miss_latency::total    181563500                       # number of overall miss cycles
+system.l3cache.WritebackDirty_accesses::.writebacks        44662                       # number of WritebackDirty accesses(hits+misses)
+system.l3cache.WritebackDirty_accesses::total        44662                       # number of WritebackDirty accesses(hits+misses)
+system.l3cache.ReadExReq_accesses::.cpu.data         5341                       # number of ReadExReq accesses(hits+misses)
+system.l3cache.ReadExReq_accesses::total         5341                       # number of ReadExReq accesses(hits+misses)
+system.l3cache.ReadSharedReq_accesses::.cpu.inst          751                       # number of ReadSharedReq accesses(hits+misses)
+system.l3cache.ReadSharedReq_accesses::.cpu.data        40033                       # number of ReadSharedReq accesses(hits+misses)
+system.l3cache.ReadSharedReq_accesses::total        40784                       # number of ReadSharedReq accesses(hits+misses)
+system.l3cache.demand_accesses::.cpu.inst          751                       # number of demand (read+write) accesses
+system.l3cache.demand_accesses::.cpu.data        45374                       # number of demand (read+write) accesses
+system.l3cache.demand_accesses::total           46125                       # number of demand (read+write) accesses
+system.l3cache.overall_accesses::.cpu.inst          751                       # number of overall (read+write) accesses
+system.l3cache.overall_accesses::.cpu.data        45374                       # number of overall (read+write) accesses
+system.l3cache.overall_accesses::total          46125                       # number of overall (read+write) accesses
+system.l3cache.ReadExReq_miss_rate::.cpu.data     0.312488                       # miss rate for ReadExReq accesses
+system.l3cache.ReadExReq_miss_rate::total     0.312488                       # miss rate for ReadExReq accesses
+system.l3cache.ReadSharedReq_miss_rate::.cpu.inst            1                       # miss rate for ReadSharedReq accesses
+system.l3cache.ReadSharedReq_miss_rate::.cpu.data     0.003422                       # miss rate for ReadSharedReq accesses
+system.l3cache.ReadSharedReq_miss_rate::total     0.021773                       # miss rate for ReadSharedReq accesses
+system.l3cache.demand_miss_rate::.cpu.inst            1                       # miss rate for demand accesses
+system.l3cache.demand_miss_rate::.cpu.data     0.039803                       # miss rate for demand accesses
+system.l3cache.demand_miss_rate::total       0.055436                       # miss rate for demand accesses
+system.l3cache.overall_miss_rate::.cpu.inst            1                       # miss rate for overall accesses
+system.l3cache.overall_miss_rate::.cpu.data     0.039803                       # miss rate for overall accesses
+system.l3cache.overall_miss_rate::total      0.055436                       # miss rate for overall accesses
+system.l3cache.ReadExReq_avg_miss_latency::.cpu.data 69624.325944                       # average ReadExReq miss latency
+system.l3cache.ReadExReq_avg_miss_latency::total 69624.325944                       # average ReadExReq miss latency
+system.l3cache.ReadSharedReq_avg_miss_latency::.cpu.inst 71702.396804                       # average ReadSharedReq miss latency
+system.l3cache.ReadSharedReq_avg_miss_latency::.cpu.data 84029.197080                       # average ReadSharedReq miss latency
+system.l3cache.ReadSharedReq_avg_miss_latency::total 73604.166667                       # average ReadSharedReq miss latency
+system.l3cache.demand_avg_miss_latency::.cpu.inst 71702.396804                       # average overall miss latency
+system.l3cache.demand_avg_miss_latency::.cpu.data 70717.054264                       # average overall miss latency
+system.l3cache.demand_avg_miss_latency::total 71006.452874                       # average overall miss latency
+system.l3cache.overall_avg_miss_latency::.cpu.inst 71702.396804                       # average overall miss latency
+system.l3cache.overall_avg_miss_latency::.cpu.data 70717.054264                       # average overall miss latency
+system.l3cache.overall_avg_miss_latency::total 71006.452874                       # average overall miss latency
+system.l3cache.blocked_cycles::no_mshrs             0                       # number of cycles access was blocked
+system.l3cache.blocked_cycles::no_targets            0                       # number of cycles access was blocked
+system.l3cache.blocked::no_mshrs                    0                       # number of cycles access was blocked
+system.l3cache.blocked::no_targets                  0                       # number of cycles access was blocked
+system.l3cache.avg_blocked_cycles::no_mshrs          nan                       # average number of cycles each access was blocked
+system.l3cache.avg_blocked_cycles::no_targets          nan                       # average number of cycles each access was blocked
+system.l3cache.ReadExReq_mshr_misses::.cpu.data         1669                       # number of ReadExReq MSHR misses
+system.l3cache.ReadExReq_mshr_misses::total         1669                       # number of ReadExReq MSHR misses
+system.l3cache.ReadSharedReq_mshr_misses::.cpu.inst          751                       # number of ReadSharedReq MSHR misses
+system.l3cache.ReadSharedReq_mshr_misses::.cpu.data          137                       # number of ReadSharedReq MSHR misses
+system.l3cache.ReadSharedReq_mshr_misses::total          888                       # number of ReadSharedReq MSHR misses
+system.l3cache.demand_mshr_misses::.cpu.inst          751                       # number of demand (read+write) MSHR misses
+system.l3cache.demand_mshr_misses::.cpu.data         1806                       # number of demand (read+write) MSHR misses
+system.l3cache.demand_mshr_misses::total         2557                       # number of demand (read+write) MSHR misses
+system.l3cache.overall_mshr_misses::.cpu.inst          751                       # number of overall MSHR misses
+system.l3cache.overall_mshr_misses::.cpu.data         1806                       # number of overall MSHR misses
+system.l3cache.overall_mshr_misses::total         2557                       # number of overall MSHR misses
+system.l3cache.ReadExReq_mshr_miss_latency::.cpu.data    112865000                       # number of ReadExReq MSHR miss cycles
+system.l3cache.ReadExReq_mshr_miss_latency::total    112865000                       # number of ReadExReq MSHR miss cycles
+system.l3cache.ReadSharedReq_mshr_miss_latency::.cpu.inst     52346500                       # number of ReadSharedReq MSHR miss cycles
+system.l3cache.ReadSharedReq_mshr_miss_latency::.cpu.data     11238000                       # number of ReadSharedReq MSHR miss cycles
+system.l3cache.ReadSharedReq_mshr_miss_latency::total     63584500                       # number of ReadSharedReq MSHR miss cycles
+system.l3cache.demand_mshr_miss_latency::.cpu.inst     52346500                       # number of demand (read+write) MSHR miss cycles
+system.l3cache.demand_mshr_miss_latency::.cpu.data    124103000                       # number of demand (read+write) MSHR miss cycles
+system.l3cache.demand_mshr_miss_latency::total    176449500                       # number of demand (read+write) MSHR miss cycles
+system.l3cache.overall_mshr_miss_latency::.cpu.inst     52346500                       # number of overall MSHR miss cycles
+system.l3cache.overall_mshr_miss_latency::.cpu.data    124103000                       # number of overall MSHR miss cycles
+system.l3cache.overall_mshr_miss_latency::total    176449500                       # number of overall MSHR miss cycles
+system.l3cache.ReadExReq_mshr_miss_rate::.cpu.data     0.312488                       # mshr miss rate for ReadExReq accesses
+system.l3cache.ReadExReq_mshr_miss_rate::total     0.312488                       # mshr miss rate for ReadExReq accesses
+system.l3cache.ReadSharedReq_mshr_miss_rate::.cpu.inst            1                       # mshr miss rate for ReadSharedReq accesses
+system.l3cache.ReadSharedReq_mshr_miss_rate::.cpu.data     0.003422                       # mshr miss rate for ReadSharedReq accesses
+system.l3cache.ReadSharedReq_mshr_miss_rate::total     0.021773                       # mshr miss rate for ReadSharedReq accesses
+system.l3cache.demand_mshr_miss_rate::.cpu.inst            1                       # mshr miss rate for demand accesses
+system.l3cache.demand_mshr_miss_rate::.cpu.data     0.039803                       # mshr miss rate for demand accesses
+system.l3cache.demand_mshr_miss_rate::total     0.055436                       # mshr miss rate for demand accesses
+system.l3cache.overall_mshr_miss_rate::.cpu.inst            1                       # mshr miss rate for overall accesses
+system.l3cache.overall_mshr_miss_rate::.cpu.data     0.039803                       # mshr miss rate for overall accesses
+system.l3cache.overall_mshr_miss_rate::total     0.055436                       # mshr miss rate for overall accesses
+system.l3cache.ReadExReq_avg_mshr_miss_latency::.cpu.data 67624.325944                       # average ReadExReq mshr miss latency
+system.l3cache.ReadExReq_avg_mshr_miss_latency::total 67624.325944                       # average ReadExReq mshr miss latency
+system.l3cache.ReadSharedReq_avg_mshr_miss_latency::.cpu.inst 69702.396804                       # average ReadSharedReq mshr miss latency
+system.l3cache.ReadSharedReq_avg_mshr_miss_latency::.cpu.data 82029.197080                       # average ReadSharedReq mshr miss latency
+system.l3cache.ReadSharedReq_avg_mshr_miss_latency::total 71604.166667                       # average ReadSharedReq mshr miss latency
+system.l3cache.demand_avg_mshr_miss_latency::.cpu.inst 69702.396804                       # average overall mshr miss latency
+system.l3cache.demand_avg_mshr_miss_latency::.cpu.data 68717.054264                       # average overall mshr miss latency
+system.l3cache.demand_avg_mshr_miss_latency::total 69006.452874                       # average overall mshr miss latency
+system.l3cache.overall_avg_mshr_miss_latency::.cpu.inst 69702.396804                       # average overall mshr miss latency
+system.l3cache.overall_avg_mshr_miss_latency::.cpu.data 68717.054264                       # average overall mshr miss latency
+system.l3cache.overall_avg_mshr_miss_latency::total 69006.452874                       # average overall mshr miss latency
+system.l3cache.replacements                         0                       # number of replacements
+system.membus.snoop_filter.tot_requests          2557                       # Total number of requests made to the snoop filter.
+system.membus.snoop_filter.hit_single_requests            0                       # Number of requests hitting in the snoop filter with a single holder of the requested data.
+system.membus.snoop_filter.hit_multi_requests            0                       # Number of requests hitting in the snoop filter with multiple (>1) holders of the requested data.
+system.membus.snoop_filter.tot_snoops               0                       # Total number of snoops made to the snoop filter.
+system.membus.snoop_filter.hit_single_snoops            0                       # Number of snoops hitting in the snoop filter with a single holder of the requested data.
+system.membus.snoop_filter.hit_multi_snoops            0                       # Number of snoops hitting in the snoop filter with multiple (>1) holders of the requested data.
+system.membus.pwrStateResidencyTicks::UNDEFINED   9373734500                       # Cumulative time (in ticks) in various power states
+system.membus.trans_dist::ReadResp                888                       # Transaction distribution
+system.membus.trans_dist::ReadExReq              1669                       # Transaction distribution
+system.membus.trans_dist::ReadExResp             1669                       # Transaction distribution
+system.membus.trans_dist::ReadSharedReq           888                       # Transaction distribution
+system.membus.pkt_count_system.l3cache.mem_side::system.mem_ctrl.port         5114                       # Packet count per connected master and slave (bytes)
+system.membus.pkt_count_system.l3cache.mem_side::total         5114                       # Packet count per connected master and slave (bytes)
+system.membus.pkt_count::total                   5114                       # Packet count per connected master and slave (bytes)
+system.membus.pkt_size_system.l3cache.mem_side::system.mem_ctrl.port       163648                       # Cumulative packet size per connected master and slave (bytes)
+system.membus.pkt_size_system.l3cache.mem_side::total       163648                       # Cumulative packet size per connected master and slave (bytes)
+system.membus.pkt_size::total                  163648                       # Cumulative packet size per connected master and slave (bytes)
+system.membus.snoops                                0                       # Total snoops (count)
+system.membus.snoopTraffic                          0                       # Total snoop traffic (bytes)
+system.membus.snoop_fanout::samples              2557                       # Request fanout histogram
+system.membus.snoop_fanout::mean                    0                       # Request fanout histogram
+system.membus.snoop_fanout::stdev                   0                       # Request fanout histogram
+system.membus.snoop_fanout::underflows              0      0.00%      0.00% # Request fanout histogram
+system.membus.snoop_fanout::0                    2557    100.00%    100.00% # Request fanout histogram
+system.membus.snoop_fanout::1                       0      0.00%    100.00% # Request fanout histogram
+system.membus.snoop_fanout::overflows               0      0.00%    100.00% # Request fanout histogram
+system.membus.snoop_fanout::min_value               0                       # Request fanout histogram
+system.membus.snoop_fanout::max_value               0                       # Request fanout histogram
+system.membus.snoop_fanout::total                2557                       # Request fanout histogram
+system.membus.reqLayer0.occupancy             1278500                       # Layer occupancy (ticks)
+system.membus.reqLayer0.utilization               0.0                       # Layer utilization (%)
+system.membus.respLayer0.occupancy            6954500                       # Layer occupancy (ticks)
+system.membus.respLayer0.utilization              0.1                       # Layer utilization (%)
+
+---------- End Simulation Statistics   ----------
