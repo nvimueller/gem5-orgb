@@ -1,0 +1,2 @@
+# Scripts de shell precisam de fim de linha LF para rodar na VM Linux
+*.sh text eol=lf
